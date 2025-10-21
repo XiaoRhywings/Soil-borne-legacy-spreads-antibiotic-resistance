@@ -1,0 +1,33 @@
+LABELS
+SEPARATOR TAB
+DATA
+Mx_All_1	s__
+Mx_All_10	s__Stenotrophomonas maltophilia_Q
+Mx_All_11	s__
+Mx_All_13	s__
+Mx_All_14	s__
+Mx_All_15	s__
+Mx_All_16	s__Pantoea endophytica
+Mx_All_17	s__Pantoea ananatis
+Mx_All_19	s__Allorhizobium taibaishanense
+Mx_All_2	s__
+Mx_All_20	s__
+Mx_All_21	s__Cellvibrio sp000263355
+Mx_All_22	s__Rahnella variigena
+Mx_All_23	s__Rouxiella badensis
+Mx_All_24	s__
+Mx_All_25	s__
+Mx_All_26	s__
+Mx_All_28	s__
+Mx_All_29	s__
+Mx_All_30	s__Pantoea eucalypti
+Mx_All_34	s__Agrobacterium salinitolerans
+Mx_All_35	s__
+Mx_All_36	s__
+Mx_All_37	s__Rhizobium sp001692325
+Mx_All_4	s__
+Mx_All_5	s__Pseudosphingobacterium domesticum
+Mx_All_6	s__
+Mx_All_7	s__
+Mx_All_8	s__
+Mx_All_9	s__Flavobacterium crocinum

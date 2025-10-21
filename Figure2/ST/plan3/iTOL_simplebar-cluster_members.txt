@@ -1,0 +1,41 @@
+DATASET_SIMPLEBAR
+SEPARATOR TAB
+COLOR	#000000
+DATASET_LABEL	cluster_members
+LEGEND_COLORS	#000000
+LEGEND_LABELS	Min. (1), Max. (3)
+LEGEND_SHAPES	1
+LEGEND_TITLE	cluster members
+MARGIN	5
+WIDTH	200
+DATA
+Mx_All_20	2
+Mx_All_35	1
+Mx_All_7	1
+Mx_All_22	1
+Mx_All_23	1
+Mx_All_17	3
+Mx_All_16	1
+Mx_All_30	1
+Mx_All_25	3
+Mx_All_21	1
+Mx_All_36	1
+Mx_All_6	1
+Mx_All_19	1
+Mx_All_37	1
+Mx_All_34	1
+Mx_All_2	3
+Mx_All_4	1
+Mx_All_10	1
+Mx_All_11	1
+Mx_All_1	1
+Mx_All_14	1
+Mx_All_26	1
+Mx_All_13	1
+Mx_All_15	1
+Mx_All_24	1
+Mx_All_28	1
+Mx_All_29	1
+Mx_All_5	1
+Mx_All_8	1
+Mx_All_9	1

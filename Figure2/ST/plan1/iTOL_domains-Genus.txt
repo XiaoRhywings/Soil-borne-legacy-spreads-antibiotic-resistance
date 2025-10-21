@@ -1,0 +1,46 @@
+DATASET_DOMAINS
+SEPARATOR TAB
+BACKBONE_COLOR	#FFFFFF
+BACKBONE_HEIGHT	0
+BORDER_WIDTH	0.5
+COLOR	#bebada
+DATASET_LABEL	Genus
+HEIGHT_FACTOR	1
+LEGEND_COLORS	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#a6cee3
+LEGEND_LABELS	g__	g__Agrobacterium	g__Allorhizobium	g__CABHOJ01	g__Cellvibrio	g__Chryseolinea	g__Conexibacter	g__Dyadobacter	g__Flavobacterium	g__FW021-bin31	g__JALRBM01	g__Lacibacter	g__Niabella	g__Pantoea	g__Pseudosphingobacterium	g__Rahnella	g__Rhizobium	g__Rouxiella	g__Stenotrophomonas	g__Trinickia	g__UBA11358
+LEGEND_SHAPES	EL	EL	EL	EL	EL	RE	RE	RE	RE	RE	TL	TL	TL	TL	TL	TR	TR	TR	TR	TR	DI
+LEGEND_TITLE	Genus
+MARGIN	5
+SHOW_DOMAIN_LABELS	0
+WIDTH	25
+DATA
+Mx_All_1	10	EL|0|10|#33a02c|g__CABHOJ01
+Mx_All_10	10	TR|0|10|#33a02c|g__Stenotrophomonas
+Mx_All_11	10	TR|0|10|#fb9a99|g__Trinickia
+Mx_All_13	10	TL|0|10|#a6cee3|g__JALRBM01
+Mx_All_14	10	RE|0|10|#a6cee3|g__Chryseolinea
+Mx_All_15	10	EL|0|10|#a6cee3|g__
+Mx_All_16	10	TL|0|10|#33a02c|g__Pantoea
+Mx_All_17	10	TL|0|10|#33a02c|g__Pantoea
+Mx_All_19	10	EL|0|10|#b2df8a|g__Allorhizobium
+Mx_All_2	10	EL|0|10|#a6cee3|g__
+Mx_All_20	10	TL|0|10|#1f78b4|g__Lacibacter
+Mx_All_21	10	EL|0|10|#fb9a99|g__Cellvibrio
+Mx_All_22	10	TR|0|10|#a6cee3|g__Rahnella
+Mx_All_23	10	TR|0|10|#b2df8a|g__Rouxiella
+Mx_All_24	10	EL|0|10|#a6cee3|g__
+Mx_All_25	10	EL|0|10|#a6cee3|g__
+Mx_All_26	10	RE|0|10|#fb9a99|g__FW021-bin31
+Mx_All_28	10	DI|0|10|#a6cee3|g__UBA11358
+Mx_All_29	10	TL|0|10|#b2df8a|g__Niabella
+Mx_All_30	10	TL|0|10|#33a02c|g__Pantoea
+Mx_All_34	10	EL|0|10|#1f78b4|g__Agrobacterium
+Mx_All_35	10	RE|0|10|#b2df8a|g__Dyadobacter
+Mx_All_36	10	EL|0|10|#fb9a99|g__Cellvibrio
+Mx_All_37	10	TR|0|10|#1f78b4|g__Rhizobium
+Mx_All_4	10	EL|0|10|#a6cee3|g__
+Mx_All_5	10	TL|0|10|#fb9a99|g__Pseudosphingobacterium
+Mx_All_6	10	RE|0|10|#1f78b4|g__Conexibacter
+Mx_All_7	10	EL|0|10|#a6cee3|g__
+Mx_All_8	10	EL|0|10|#a6cee3|g__
+Mx_All_9	10	RE|0|10|#33a02c|g__Flavobacterium

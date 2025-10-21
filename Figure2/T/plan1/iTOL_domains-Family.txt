@@ -1,0 +1,107 @@
+DATASET_DOMAINS
+SEPARATOR TAB
+BACKBONE_COLOR	#FFFFFF
+BACKBONE_HEIGHT	0
+BORDER_WIDTH	0.5
+COLOR	#bebada
+DATASET_LABEL	Family
+HEIGHT_FACTOR	1
+LEGEND_COLORS	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99
+LEGEND_LABELS	f__70-9	f__Acetobacteraceae	f__Acidothermaceae	f__Aeromonadaceae	f__Bdellovibrionaceae	f__Burkholderiaceae	f__Burkholderiaceae_B	f__Burkholderiaceae_C	f__Caulobacteraceae	f__Chitinophagaceae	f__Enterobacteriaceae	f__Flavobacteriaceae	f__Hyphomicrobiaceae	f__Lactobacillaceae	f__Methyloligellaceae	f__Microbacteriaceae	f__Moraxellaceae	f__Mycobacteriaceae	f__NBRC-103111	f__Paenibacillaceae	f__Pseudomonadaceae	f__Pseudonocardiaceae	f__REEB76	f__Rhizobiaceae	f__Rhodanobacteraceae	f__Salinicoccaceae	f__Sphingobacteriaceae	f__Sphingomonadaceae	f__Spirosomaceae	f__Steroidobacteraceae	f__Thermomicrobiaceae	f__UBA4665	f__Weeksellaceae	f__Xanthobacteraceae	f__Xanthomonadaceae
+LEGEND_SHAPES	EL	EL	EL	EL	EL	EL	RE	RE	RE	RE	RE	RE	TL	TL	TL	TL	TL	TL	TR	TR	TR	TR	TR	TR	DI	DI	DI	DI	DI	DI	HH	HH	HH	HH	HH
+LEGEND_TITLE	Family
+MARGIN	5
+SHOW_DOMAIN_LABELS	0
+WIDTH	25
+DATA
+Mx_All_1	10	TL|0|10|#33a02c|f__Microbacteriaceae
+Mx_All_10	10	HH|0|10|#a6cee3|f__Thermomicrobiaceae
+Mx_All_11	10	HH|0|10|#33a02c|f__Xanthobacteraceae
+Mx_All_12	10	HH|0|10|#fb9a99|f__Xanthomonadaceae
+Mx_All_13	10	TL|0|10|#1f78b4|f__Lactobacillaceae
+Mx_All_14	10	EL|0|10|#33a02c|f__Aeromonadaceae
+Mx_All_15	10	TL|0|10|#33a02c|f__Microbacteriaceae
+Mx_All_16	10	TL|0|10|#33a02c|f__Microbacteriaceae
+Mx_All_17	10	TR|0|10|#b2df8a|f__Pseudomonadaceae
+Mx_All_18	10	DI|0|10|#33a02c|f__Sphingomonadaceae
+Mx_All_19	10	EL|0|10|#1f78b4|f__Acetobacteraceae
+Mx_All_2	10	HH|0|10|#b2df8a|f__Weeksellaceae
+Mx_All_20	10	RE|0|10|#fb9a99|f__Enterobacteriaceae
+Mx_All_21	10	TL|0|10|#a6cee3|f__Hyphomicrobiaceae
+Mx_All_22	10	HH|0|10|#b2df8a|f__Weeksellaceae
+Mx_All_23	10	HH|0|10|#b2df8a|f__Weeksellaceae
+Mx_All_24	10	TR|0|10|#e31a1c|f__Rhizobiaceae
+Mx_All_25	10	EL|0|10|#fb9a99|f__Bdellovibrionaceae
+Mx_All_26	10	TL|0|10|#e31a1c|f__Mycobacteriaceae
+Mx_All_27	10	HH|0|10|#b2df8a|f__Weeksellaceae
+Mx_All_28	10	RE|0|10|#fb9a99|f__Enterobacteriaceae
+Mx_All_29	10	EL|0|10|#a6cee3|f__70-9
+Mx_All_3	10	TL|0|10|#e31a1c|f__Mycobacteriaceae
+Mx_All_30	10	EL|0|10|#a6cee3|f__70-9
+Mx_All_31	10	RE|0|10|#e31a1c|f__Flavobacteriaceae
+Mx_All_32	10	TR|0|10|#e31a1c|f__Rhizobiaceae
+Mx_All_33	10	RE|0|10|#1f78b4|f__Burkholderiaceae_C
+Mx_All_34	10	DI|0|10|#33a02c|f__Sphingomonadaceae
+Mx_All_35	10	RE|0|10|#33a02c|f__Chitinophagaceae
+Mx_All_36	10	HH|0|10|#fb9a99|f__Xanthomonadaceae
+Mx_All_37	10	DI|0|10|#33a02c|f__Sphingomonadaceae
+Mx_All_38	10	TL|0|10|#33a02c|f__Microbacteriaceae
+Mx_All_39	10	TL|0|10|#1f78b4|f__Lactobacillaceae
+Mx_All_4	10	TR|0|10|#a6cee3|f__NBRC-103111
+Mx_All_40	10	RE|0|10|#b2df8a|f__Caulobacteraceae
+Mx_All_41	10	DI|0|10|#e31a1c|f__Steroidobacteraceae
+Mx_All_42	10	RE|0|10|#fb9a99|f__Enterobacteriaceae
+Mx_All_43	10	TL|0|10|#fb9a99|f__Moraxellaceae
+Mx_All_44	10	TL|0|10|#a6cee3|f__Hyphomicrobiaceae
+Mx_All_45	10	TR|0|10|#e31a1c|f__Rhizobiaceae
+Mx_All_46	10	DI|0|10|#33a02c|f__Sphingomonadaceae
+Mx_All_47	10	DI|0|10|#33a02c|f__Sphingomonadaceae
+Mx_All_48	10	DI|0|10|#b2df8a|f__Sphingobacteriaceae
+Mx_All_49	10	TR|0|10|#e31a1c|f__Rhizobiaceae
+Mx_All_5	10	HH|0|10|#b2df8a|f__Weeksellaceae
+Mx_All_50	10	TR|0|10|#fb9a99|f__REEB76
+Mx_All_51	10	TL|0|10|#33a02c|f__Microbacteriaceae
+Mx_All_52	10	HH|0|10|#fb9a99|f__Xanthomonadaceae
+Mx_All_53	10	RE|0|10|#e31a1c|f__Flavobacteriaceae
+Mx_All_54	10	TR|0|10|#b2df8a|f__Pseudomonadaceae
+Mx_All_55	10	HH|0|10|#fb9a99|f__Xanthomonadaceae
+Mx_All_56	10	DI|0|10|#a6cee3|f__Rhodanobacteraceae
+Mx_All_57	10	TR|0|10|#b2df8a|f__Pseudomonadaceae
+Mx_All_58	10	RE|0|10|#b2df8a|f__Caulobacteraceae
+Mx_All_59	10	TL|0|10|#33a02c|f__Microbacteriaceae
+Mx_All_6	10	TL|0|10|#b2df8a|f__Methyloligellaceae
+Mx_All_60	10	TL|0|10|#1f78b4|f__Lactobacillaceae
+Mx_All_61	10	TL|0|10|#fb9a99|f__Moraxellaceae
+Mx_All_62	10	TR|0|10|#33a02c|f__Pseudonocardiaceae
+Mx_All_63	10	RE|0|10|#b2df8a|f__Caulobacteraceae
+Mx_All_64	10	RE|0|10|#fb9a99|f__Enterobacteriaceae
+Mx_All_65	10	HH|0|10|#fb9a99|f__Xanthomonadaceae
+Mx_All_66	10	DI|0|10|#b2df8a|f__Sphingobacteriaceae
+Mx_All_67	10	RE|0|10|#33a02c|f__Chitinophagaceae
+Mx_All_68	10	TL|0|10|#33a02c|f__Microbacteriaceae
+Mx_All_69	10	RE|0|10|#33a02c|f__Chitinophagaceae
+Mx_All_7	10	HH|0|10|#fb9a99|f__Xanthomonadaceae
+Mx_All_70	10	RE|0|10|#e31a1c|f__Flavobacteriaceae
+Mx_All_71	10	RE|0|10|#33a02c|f__Chitinophagaceae
+Mx_All_72	10	EL|0|10|#b2df8a|f__Acidothermaceae
+Mx_All_73	10	TL|0|10|#33a02c|f__Microbacteriaceae
+Mx_All_74	10	RE|0|10|#fb9a99|f__Enterobacteriaceae
+Mx_All_75	10	EL|0|10|#e31a1c|f__Burkholderiaceae
+Mx_All_76	10	RE|0|10|#33a02c|f__Chitinophagaceae
+Mx_All_77	10	RE|0|10|#fb9a99|f__Enterobacteriaceae
+Mx_All_78	10	RE|0|10|#e31a1c|f__Flavobacteriaceae
+Mx_All_79	10	RE|0|10|#1f78b4|f__Burkholderiaceae_C
+Mx_All_8	10	DI|0|10|#a6cee3|f__Rhodanobacteraceae
+Mx_All_80	10	TL|0|10|#e31a1c|f__Mycobacteriaceae
+Mx_All_81	10	HH|0|10|#1f78b4|f__UBA4665
+Mx_All_82	10	HH|0|10|#b2df8a|f__Weeksellaceae
+Mx_All_83	10	DI|0|10|#a6cee3|f__Rhodanobacteraceae
+Mx_All_84	10	DI|0|10|#b2df8a|f__Sphingobacteriaceae
+Mx_All_85	10	RE|0|10|#a6cee3|f__Burkholderiaceae_B
+Mx_All_87	10	TR|0|10|#1f78b4|f__Paenibacillaceae
+Mx_All_88	10	TL|0|10|#fb9a99|f__Moraxellaceae
+Mx_All_89	10	DI|0|10|#a6cee3|f__Rhodanobacteraceae
+Mx_All_9	10	DI|0|10|#fb9a99|f__Spirosomaceae
+Mx_All_90	10	TL|0|10|#33a02c|f__Microbacteriaceae
+Mx_All_91	10	DI|0|10|#1f78b4|f__Salinicoccaceae
+Mx_All_92	10	TR|0|10|#b2df8a|f__Pseudomonadaceae

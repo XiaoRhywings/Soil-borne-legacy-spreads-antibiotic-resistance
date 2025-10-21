@@ -1,0 +1,42 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+BORDER_WIDTH	0
+COLOR	#bebada
+DATASET_LABEL	Species
+LEGEND_COLORS	#8393c7	#8ad256	#6a49c5	#d2b351	#cb55c3	#4d4040	#c4527c	#57743d	#d85439	#7accb1	#925136	#ceb2ab	#512f67
+LEGEND_LABELS	s__	s__Agrobacterium salinitolerans	s__Allorhizobium taibaishanense	s__Cellvibrio sp000263355	s__Flavobacterium crocinum	s__Pantoea ananatis	s__Pantoea endophytica	s__Pantoea eucalypti	s__Pseudosphingobacterium domesticum	s__Rahnella variigena	s__Rhizobium sp001692325	s__Rouxiella badensis	s__Stenotrophomonas maltophilia_Q
+LEGEND_SHAPES	1	1	1	1	1	1	1	1	1	1	1	1	1
+LEGEND_TITLE	Species
+MARGIN	5
+STRIP_WIDTH	25
+DATA
+Mx_All_1	#8393c7	s__
+Mx_All_10	#512f67	s__Stenotrophomonas maltophilia_Q
+Mx_All_11	#8393c7	s__
+Mx_All_13	#8393c7	s__
+Mx_All_14	#8393c7	s__
+Mx_All_15	#8393c7	s__
+Mx_All_16	#c4527c	s__Pantoea endophytica
+Mx_All_17	#4d4040	s__Pantoea ananatis
+Mx_All_19	#6a49c5	s__Allorhizobium taibaishanense
+Mx_All_2	#8393c7	s__
+Mx_All_20	#8393c7	s__
+Mx_All_21	#d2b351	s__Cellvibrio sp000263355
+Mx_All_22	#7accb1	s__Rahnella variigena
+Mx_All_23	#ceb2ab	s__Rouxiella badensis
+Mx_All_24	#8393c7	s__
+Mx_All_25	#8393c7	s__
+Mx_All_26	#8393c7	s__
+Mx_All_28	#8393c7	s__
+Mx_All_29	#8393c7	s__
+Mx_All_30	#57743d	s__Pantoea eucalypti
+Mx_All_34	#8ad256	s__Agrobacterium salinitolerans
+Mx_All_35	#8393c7	s__
+Mx_All_36	#8393c7	s__
+Mx_All_37	#925136	s__Rhizobium sp001692325
+Mx_All_4	#8393c7	s__
+Mx_All_5	#d85439	s__Pseudosphingobacterium domesticum
+Mx_All_6	#8393c7	s__
+Mx_All_7	#8393c7	s__
+Mx_All_8	#8393c7	s__
+Mx_All_9	#cb55c3	s__Flavobacterium crocinum

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 25.4.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="图层_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 500 695" style="enable-background:new 0 0 500 695;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;}
+	.st1{fill:#FDDED7;fill-opacity:0.5;}
+	.st2{fill:#F5BE8F;fill-opacity:0.5;}
+	.st3{fill:#C1E0DB;fill-opacity:0.5;}
+	.st4{font-family:'Arial-ItalicMT';}
+	.st5{font-size:10px;}
+	.st6{font-family:'ArialMT';}
+	.st7{font-size:8px;}
+	.st8{fill:#FDDED7;fill-opacity:0.5;stroke:#FDDED7;stroke-width:0.75;stroke-miterlimit:10;}
+	.st9{fill:#FFFFFF;}
+	.st10{fill:none;stroke:#000000;stroke-width:0.4;stroke-miterlimit:10;stroke-opacity:0.7;}
+	.st11{fill:#F5BE8F;fill-opacity:0.5;stroke:#F5BE8F;stroke-width:0.75;stroke-miterlimit:10;}
+	.st12{fill:#C1E0DB;fill-opacity:0.5;stroke:#C1E0DB;stroke-width:0.75;stroke-miterlimit:10;}
+	.st13{fill:none;stroke:#000000;stroke-miterlimit:10;stroke-opacity:0.7;}
+	.st14{fill-opacity:0.7;}
+	.st15{fill:#9C6A9C;fill-opacity:0.2857;stroke:#000000;stroke-width:0.75;stroke-miterlimit:10;stroke-opacity:0.5;}
+	.st16{fill:#9C6A9C;fill-opacity:0.4;stroke:#000000;stroke-width:0.75;stroke-miterlimit:10;stroke-opacity:0.5;}
+	.st17{fill:#9C6A9C;fill-opacity:0.6667;stroke:#000000;stroke-width:0.75;stroke-miterlimit:10;stroke-opacity:0.5;}
+	.st18{font-family:'Arial-BoldMT';}
+	.st19{font-size:12px;}
+	.st20{enable-background:new    ;}
+	.st21{fill:#FDDED7;}
+	.st22{font-size:14px;}
+	.st23{fill:#F5BE8F;}
+	.st24{fill:#C1E0DB;}
+</style>
+<g>
+	<path class="st0" d="M0,0"/>
+	<g transform="translate(171,142) rotate(0,0,0) scale(1,1)">
+		<path class="st1" d="M120,0c0,66.3-53.7,120-120,120S-120,66.3-120,0S-66.3-120,0-120c66.2,0,119.9,53.7,120,119.9"/>
+	</g>
+	<path class="st1" d="M0,0"/>
+	<g transform="translate(327,142) rotate(0,0,0) scale(1,1)">
+		<path class="st2" d="M120,0c0,66.3-53.7,120-120,120S-120,66.3-120,0S-66.3-120,0-120c66.2,0,119.9,53.7,120,119.9"/>
+	</g>
+	<path class="st2" d="M0,0"/>
+	<g transform="translate(249,271) rotate(0,0,0) scale(1,1)">
+		<path class="st3" d="M120,0c0,66.3-53.7,120-120,120S-120,66.3-120,0S-66.3-120,0-120c66.2,0,119.9,53.7,120,119.9"/>
+	</g>
+	<text transform="matrix(1 0 0 1 214.9829 442)" class="st4 st5">Size of each list</text>
+	<text transform="matrix(1 0 0 1 40.5508 537)" class="st6 st7">0</text>
+	<text transform="matrix(1 0 0 1 31.6523 502.5)" class="st6 st7">383</text>
+	<text transform="matrix(1 0 0 1 31.6523 469)" class="st6 st7">766</text>
+	<path class="st8" d="M70,465h103.3v70H70V465z"/>
+	<text transform="matrix(1 0 0 1 154.9857 480)" class="st9 st6 st7">766</text>
+	<text transform="matrix(1 0 0 1 117.6667 550)" class="st6 st7">IR+DR</text>
+	<path class="st10" d="M121.7,535v5V535z"/>
+	<path class="st11" d="M193.3,470.9h103.3V535H193.3V470.9z"/>
+	<text transform="matrix(1 0 0 1 278.319 485.9399)" class="st9 st6 st7">701</text>
+	<text transform="matrix(1 0 0 1 241.71 549.9998)" class="st6 st7">HR</text>
+	<path class="st10" d="M245,535v5V535z"/>
+	<path class="st12" d="M316.7,479.1H420V535H316.7V479.1z"/>
+	<text transform="matrix(1 0 0 1 401.6523 494.0731)" class="st9 st6 st7">612</text>
+	<text transform="matrix(1 0 0 1 363.222 550)" class="st6 st7">TXR+TXF</text>
+	<path class="st10" d="M368.3,535v5V535z"/>
+	<path class="st13" d="M50,535v-85V535z"/>
+	<path class="st13" d="M50,535h400H50z"/>
+	<path class="st10" d="M47,499h6H47z"/>
+	<path class="st10" d="M47,465h6H47z"/>
+	<path class="st10" d="M0,0"/>
+	<g>
+		<path class="st14" d="M50,440l-4,10h8"/>
+	</g>
+	<path class="st14" d="M0,0"/>
+	<g>
+		<path class="st14" d="M460,535l-10-4v8"/>
+	</g>
+	<text transform="matrix(1 0 0 1 122.1729 585)" class="st4 st5">Number of elements: specific (1) or shared by 2, 3, ... lists</text>
+	<path class="st15" d="M60,600h174.6v20H60V600z"/>
+	<text transform="matrix(1 0 0 1 140.6384 614)" class="st9 st6 st7">433</text>
+	<text transform="matrix(1 0 0 1 145.0876 642)" class="st6 st7">3</text>
+	<path class="st10" d="M147.3,625v5V625z"/>
+	<path class="st16" d="M236.6,600h100.8v20H236.6V600z"/>
+	<text transform="matrix(1 0 0 1 280.347 614)" class="st9 st6 st7">252</text>
+	<text transform="matrix(1 0 0 1 284.7962 642)" class="st6 st7">2</text>
+	<path class="st10" d="M287,625v5V625z"/>
+	<path class="st17" d="M339.4,600H450v20H339.4V600z"/>
+	<text transform="matrix(1 0 0 1 388.0348 614)" class="st9 st6 st7">276</text>
+	<text transform="matrix(1 0 0 1 392.484 642)" class="st6 st7">1</text>
+	<path class="st10" d="M394.7,625v5V625z"/>
+	<path class="st13" d="M50,625h410H50z"/>
+	<text transform="matrix(1 0 0 1 110.9893 114)" class="st18 st19">106</text>
+	<text transform="matrix(1 0 0 1 356.3262 114)" class="st18 st19">80</text>
+	<text transform="matrix(1 0 0 1 241.3262 344)" class="st18 st19">90</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 235.9893 114)" class="st18 st19">163</text>
+	<text transform="matrix(1 0 0 1 166.3262 234)" class="st18 st19">64</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 316.3262 234)" class="st18 st19">25</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 235.9893 189)" class="st18 st19">433</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<text transform="matrix(1 0 0 1 -998.3369 -2186)" class="st6 st19">0</text>
+	<g class="st20">
+		<text transform="matrix(1 0 0 1 68 19)" class="st21 st6 st22">IR+DR</text>
+	</g>
+	<g class="st20">
+		<text transform="matrix(1 0 0 1 389.8896 19)" class="st23 st6 st22">HR</text>
+	</g>
+	<g class="st20">
+		<text transform="matrix(1 0 0 1 231.0552 414)" class="st24 st6 st22">TXR+TXF</text>
+	</g>
+</g>
+</svg>

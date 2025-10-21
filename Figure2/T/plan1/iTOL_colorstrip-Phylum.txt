@@ -1,0 +1,103 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+BORDER_WIDTH	0.5
+COLOR	#bebada
+DATASET_LABEL	Phylum
+LEGEND_COLORS	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#fdbf6f
+LEGEND_LABELS	p__Actinomycetota	p__Bacillota	p__Bacteroidota	p__Bdellovibrionota	p__Chloroflexota	p__Patescibacteria	p__Pseudomonadota
+LEGEND_SHAPES	1	1	1	1	1	1	1
+LEGEND_TITLE	Phylum
+MARGIN	5
+STRIP_WIDTH	25
+DATA
+Mx_All_1	#a6cee3	p__Actinomycetota
+Mx_All_10	#fb9a99	p__Chloroflexota
+Mx_All_11	#fdbf6f	p__Pseudomonadota
+Mx_All_12	#fdbf6f	p__Pseudomonadota
+Mx_All_13	#1f78b4	p__Bacillota
+Mx_All_14	#fdbf6f	p__Pseudomonadota
+Mx_All_15	#a6cee3	p__Actinomycetota
+Mx_All_16	#a6cee3	p__Actinomycetota
+Mx_All_17	#fdbf6f	p__Pseudomonadota
+Mx_All_18	#fdbf6f	p__Pseudomonadota
+Mx_All_19	#fdbf6f	p__Pseudomonadota
+Mx_All_2	#b2df8a	p__Bacteroidota
+Mx_All_20	#fdbf6f	p__Pseudomonadota
+Mx_All_21	#fdbf6f	p__Pseudomonadota
+Mx_All_22	#b2df8a	p__Bacteroidota
+Mx_All_23	#b2df8a	p__Bacteroidota
+Mx_All_24	#fdbf6f	p__Pseudomonadota
+Mx_All_25	#33a02c	p__Bdellovibrionota
+Mx_All_26	#a6cee3	p__Actinomycetota
+Mx_All_27	#b2df8a	p__Bacteroidota
+Mx_All_28	#fdbf6f	p__Pseudomonadota
+Mx_All_29	#a6cee3	p__Actinomycetota
+Mx_All_3	#a6cee3	p__Actinomycetota
+Mx_All_30	#a6cee3	p__Actinomycetota
+Mx_All_31	#b2df8a	p__Bacteroidota
+Mx_All_32	#fdbf6f	p__Pseudomonadota
+Mx_All_33	#fdbf6f	p__Pseudomonadota
+Mx_All_34	#fdbf6f	p__Pseudomonadota
+Mx_All_35	#b2df8a	p__Bacteroidota
+Mx_All_36	#fdbf6f	p__Pseudomonadota
+Mx_All_37	#fdbf6f	p__Pseudomonadota
+Mx_All_38	#a6cee3	p__Actinomycetota
+Mx_All_39	#1f78b4	p__Bacillota
+Mx_All_4	#1f78b4	p__Bacillota
+Mx_All_40	#fdbf6f	p__Pseudomonadota
+Mx_All_41	#fdbf6f	p__Pseudomonadota
+Mx_All_42	#fdbf6f	p__Pseudomonadota
+Mx_All_43	#fdbf6f	p__Pseudomonadota
+Mx_All_44	#fdbf6f	p__Pseudomonadota
+Mx_All_45	#fdbf6f	p__Pseudomonadota
+Mx_All_46	#fdbf6f	p__Pseudomonadota
+Mx_All_47	#fdbf6f	p__Pseudomonadota
+Mx_All_48	#b2df8a	p__Bacteroidota
+Mx_All_49	#fdbf6f	p__Pseudomonadota
+Mx_All_5	#b2df8a	p__Bacteroidota
+Mx_All_50	#fdbf6f	p__Pseudomonadota
+Mx_All_51	#a6cee3	p__Actinomycetota
+Mx_All_52	#fdbf6f	p__Pseudomonadota
+Mx_All_53	#b2df8a	p__Bacteroidota
+Mx_All_54	#fdbf6f	p__Pseudomonadota
+Mx_All_55	#fdbf6f	p__Pseudomonadota
+Mx_All_56	#fdbf6f	p__Pseudomonadota
+Mx_All_57	#fdbf6f	p__Pseudomonadota
+Mx_All_58	#fdbf6f	p__Pseudomonadota
+Mx_All_59	#a6cee3	p__Actinomycetota
+Mx_All_6	#fdbf6f	p__Pseudomonadota
+Mx_All_60	#1f78b4	p__Bacillota
+Mx_All_61	#fdbf6f	p__Pseudomonadota
+Mx_All_62	#a6cee3	p__Actinomycetota
+Mx_All_63	#fdbf6f	p__Pseudomonadota
+Mx_All_64	#fdbf6f	p__Pseudomonadota
+Mx_All_65	#fdbf6f	p__Pseudomonadota
+Mx_All_66	#b2df8a	p__Bacteroidota
+Mx_All_67	#b2df8a	p__Bacteroidota
+Mx_All_68	#a6cee3	p__Actinomycetota
+Mx_All_69	#b2df8a	p__Bacteroidota
+Mx_All_7	#fdbf6f	p__Pseudomonadota
+Mx_All_70	#b2df8a	p__Bacteroidota
+Mx_All_71	#b2df8a	p__Bacteroidota
+Mx_All_72	#a6cee3	p__Actinomycetota
+Mx_All_73	#a6cee3	p__Actinomycetota
+Mx_All_74	#fdbf6f	p__Pseudomonadota
+Mx_All_75	#fdbf6f	p__Pseudomonadota
+Mx_All_76	#b2df8a	p__Bacteroidota
+Mx_All_77	#fdbf6f	p__Pseudomonadota
+Mx_All_78	#b2df8a	p__Bacteroidota
+Mx_All_79	#fdbf6f	p__Pseudomonadota
+Mx_All_8	#fdbf6f	p__Pseudomonadota
+Mx_All_80	#a6cee3	p__Actinomycetota
+Mx_All_81	#e31a1c	p__Patescibacteria
+Mx_All_82	#b2df8a	p__Bacteroidota
+Mx_All_83	#fdbf6f	p__Pseudomonadota
+Mx_All_84	#b2df8a	p__Bacteroidota
+Mx_All_85	#fdbf6f	p__Pseudomonadota
+Mx_All_87	#1f78b4	p__Bacillota
+Mx_All_88	#fdbf6f	p__Pseudomonadota
+Mx_All_89	#fdbf6f	p__Pseudomonadota
+Mx_All_9	#b2df8a	p__Bacteroidota
+Mx_All_90	#a6cee3	p__Actinomycetota
+Mx_All_91	#1f78b4	p__Bacillota
+Mx_All_92	#fdbf6f	p__Pseudomonadota

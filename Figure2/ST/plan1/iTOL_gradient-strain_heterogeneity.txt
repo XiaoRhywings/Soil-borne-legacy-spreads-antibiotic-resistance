@@ -1,0 +1,44 @@
+DATASET_GRADIENT
+SEPARATOR TAB
+BORDER_WIDTH	0.5
+COLOR	#fb9a99
+COLOR_MAX	#b15928
+COLOR_MIN	#e5e5e5
+DATASET_LABEL	strain_heterogeneity
+LEGEND_COLORS	#e5e5e5	#b15928
+LEGEND_LABELS	Min. (0.0)	Max. (100.0)
+LEGEND_SHAPES	1	1
+LEGEND_TITLE	strain heterogeneity
+MARGIN	5
+STRIP_WIDTH	50
+DATA
+Mx_All_1	20
+Mx_All_10	25
+Mx_All_11	38.46
+Mx_All_13	0
+Mx_All_14	53.85
+Mx_All_15	50
+Mx_All_16	80
+Mx_All_17	81.25
+Mx_All_19	18.18
+Mx_All_2	94.44
+Mx_All_20	90.91
+Mx_All_21	75
+Mx_All_22	12.5
+Mx_All_23	25
+Mx_All_24	0
+Mx_All_25	100
+Mx_All_26	77.78
+Mx_All_28	0
+Mx_All_29	42.86
+Mx_All_30	92.94
+Mx_All_34	34.78
+Mx_All_35	70
+Mx_All_36	94.12
+Mx_All_37	7.89
+Mx_All_4	0
+Mx_All_5	28.57
+Mx_All_6	42.86
+Mx_All_7	45.45
+Mx_All_8	0
+Mx_All_9	70

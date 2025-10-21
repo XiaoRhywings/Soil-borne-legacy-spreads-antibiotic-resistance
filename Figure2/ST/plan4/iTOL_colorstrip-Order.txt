@@ -1,0 +1,42 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+BORDER_WIDTH	0
+COLOR	#bebada
+DATASET_LABEL	Order
+LEGEND_COLORS	#a2d1cd	#5d39a8	#71d14c	#cb56c7	#7ed094	#4d4040	#7077b8	#c28b4c	#cd9dae	#c64a34	#55868c	#cccb51	#b2436e	#567137
+LEGEND_LABELS	o__Burkholderiales	o__Chitinophagales	o__Chlamydiales	o__Cytophagales	o__Enterobacterales	o__Flavobacteriales	o__Pedosphaerales	o__Pseudomonadales	o__Rhizobiales	o__Saccharimonadales	o__Solirubrobacterales	o__Sphingobacteriales	o__UBA8317	o__Xanthomonadales
+LEGEND_SHAPES	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+LEGEND_TITLE	Order
+MARGIN	5
+STRIP_WIDTH	25
+DATA
+Mx_All_1	#a2d1cd	o__Burkholderiales
+Mx_All_10	#567137	o__Xanthomonadales
+Mx_All_11	#a2d1cd	o__Burkholderiales
+Mx_All_13	#c64a34	o__Saccharimonadales
+Mx_All_14	#cb56c7	o__Cytophagales
+Mx_All_15	#cb56c7	o__Cytophagales
+Mx_All_16	#7ed094	o__Enterobacterales
+Mx_All_17	#7ed094	o__Enterobacterales
+Mx_All_19	#cd9dae	o__Rhizobiales
+Mx_All_2	#c28b4c	o__Pseudomonadales
+Mx_All_20	#5d39a8	o__Chitinophagales
+Mx_All_21	#c28b4c	o__Pseudomonadales
+Mx_All_22	#7ed094	o__Enterobacterales
+Mx_All_23	#7ed094	o__Enterobacterales
+Mx_All_24	#71d14c	o__Chlamydiales
+Mx_All_25	#b2436e	o__UBA8317
+Mx_All_26	#5d39a8	o__Chitinophagales
+Mx_All_28	#7077b8	o__Pedosphaerales
+Mx_All_29	#5d39a8	o__Chitinophagales
+Mx_All_30	#7ed094	o__Enterobacterales
+Mx_All_34	#cd9dae	o__Rhizobiales
+Mx_All_35	#cb56c7	o__Cytophagales
+Mx_All_36	#c28b4c	o__Pseudomonadales
+Mx_All_37	#cd9dae	o__Rhizobiales
+Mx_All_4	#c28b4c	o__Pseudomonadales
+Mx_All_5	#cccb51	o__Sphingobacteriales
+Mx_All_6	#55868c	o__Solirubrobacterales
+Mx_All_7	#5d39a8	o__Chitinophagales
+Mx_All_8	#c64a34	o__Saccharimonadales
+Mx_All_9	#4d4040	o__Flavobacteriales

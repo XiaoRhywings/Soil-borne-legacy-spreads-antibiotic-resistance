@@ -1,0 +1,107 @@
+DATASET_DOMAINS
+SEPARATOR TAB
+BACKBONE_COLOR	#FFFFFF
+BACKBONE_HEIGHT	0
+BORDER_WIDTH	0.5
+COLOR	#bebada
+DATASET_LABEL	Genus
+HEIGHT_FACTOR	1
+LEGEND_COLORS	#1b9e77	#d95f02	#7570b3	#e7298a	#66a61e	#e6ab02	#a6761d	#666666	#1b9e77	#d95f02	#7570b3	#e7298a	#66a61e	#e6ab02	#a6761d	#666666	#1b9e77	#d95f02	#7570b3	#e7298a	#66a61e	#e6ab02	#a6761d	#666666	#1b9e77	#d95f02	#7570b3	#e7298a	#66a61e	#e6ab02	#a6761d	#666666	#1b9e77	#d95f02	#7570b3	#e7298a	#66a61e	#e6ab02	#a6761d	#666666	#1b9e77	#d95f02	#7570b3	#e7298a	#66a61e	#e6ab02	#a6761d	#666666	#1b9e77	#d95f02	#7570b3	#e7298a	#66a61e	#e6ab02	#a6761d	#666666	#1b9e77
+LEGEND_LABELS	g__	g__Acetobacter	g__Acidovorax	g__Acinetobacter	g__Aeromonas	g__Agrobacterium	g__Arachidicoccus	g__Asticcacaulis	g__Bdellovibrio	g__Bordetella_B	g__Brevundimonas	g__Castellaniella	g__Chishuiella	g__Chryseobacterium	g__Citrobacter_A	g__Corynebacterium	g__Dyadobacter	g__Dyella	g__Edaphocola	g__Elizabethkingia	g__Enterobacter	g__Ewingella	g__Flavobacterium	g__Hanamia	g__Hyphomicrobium_B	g__Kosakonia	g__Lacisediminihabitans	g__Lactiplantibacillus	g__Leifsonia	g__Leuconostoc	g__Microbacterium	g__Mycobacterium	g__Nitrolancea	g__Novosphingobium	g__Ochrobactrum	g__Oxalicibacterium	g__Paenibacillus_E	g__PALSA-1196	g__Pedobacter	g__Periweissella	g__Pristimantibacillus	g__Pseudescherichia	g__Pseudolabrys	g__Pseudolysinimonas	g__Pseudomonas	g__Pseudomonas_E	g__Pseudoxanthomonas_A	g__Rhizobium	g__Rhodanobacter	g__Saccharomonospora	g__Salinicoccus	g__Shinella	g__Sphingobacterium	g__Sphingobium	g__Stenotrophomonas	g__Tatumella	g__VAYN01
+LEGEND_SHAPES	EL	EL	EL	EL	EL	EL	EL	EL	RE	RE	RE	RE	RE	RE	RE	RE	TL	TL	TL	TL	TL	TL	TL	TL	TR	TR	TR	TR	TR	TR	TR	TR	DI	DI	DI	DI	DI	DI	DI	DI	HH	HH	HH	HH	HH	HH	HH	HH	HV	HV	HV	HV	HV	HV	HV	HV	PL
+LEGEND_TITLE	Genus
+MARGIN	5
+SHOW_DOMAIN_LABELS	0
+WIDTH	25
+DATA
+Mx_All_1	10	TR|0|10|#a6761d|g__Microbacterium
+Mx_All_10	10	DI|0|10|#1b9e77|g__Nitrolancea
+Mx_All_11	10	HH|0|10|#7570b3|g__Pseudolabrys
+Mx_All_12	10	HV|0|10|#a6761d|g__Stenotrophomonas
+Mx_All_13	10	TR|0|10|#e6ab02|g__Leuconostoc
+Mx_All_14	10	EL|0|10|#66a61e|g__Aeromonas
+Mx_All_15	10	TR|0|10|#a6761d|g__Microbacterium
+Mx_All_16	10	TR|0|10|#a6761d|g__Microbacterium
+Mx_All_17	10	HH|0|10|#66a61e|g__Pseudomonas
+Mx_All_18	10	DI|0|10|#d95f02|g__Novosphingobium
+Mx_All_19	10	EL|0|10|#d95f02|g__Acetobacter
+Mx_All_2	10	RE|0|10|#e6ab02|g__Chryseobacterium
+Mx_All_20	10	TL|0|10|#66a61e|g__Enterobacter
+Mx_All_21	10	TR|0|10|#1b9e77|g__Hyphomicrobium_B
+Mx_All_22	10	RE|0|10|#e6ab02|g__Chryseobacterium
+Mx_All_23	10	RE|0|10|#66a61e|g__Chishuiella
+Mx_All_24	10	HV|0|10|#e7298a|g__Shinella
+Mx_All_25	10	RE|0|10|#1b9e77|g__Bdellovibrio
+Mx_All_26	10	RE|0|10|#666666|g__Corynebacterium
+Mx_All_27	10	RE|0|10|#e6ab02|g__Chryseobacterium
+Mx_All_28	10	HV|0|10|#666666|g__Tatumella
+Mx_All_29	10	PL|0|10|#1b9e77|g__VAYN01
+Mx_All_3	10	RE|0|10|#666666|g__Corynebacterium
+Mx_All_30	10	PL|0|10|#1b9e77|g__VAYN01
+Mx_All_31	10	TL|0|10|#a6761d|g__Flavobacterium
+Mx_All_32	10	DI|0|10|#7570b3|g__Ochrobactrum
+Mx_All_33	10	RE|0|10|#d95f02|g__Bordetella_B
+Mx_All_34	10	DI|0|10|#d95f02|g__Novosphingobium
+Mx_All_35	10	TL|0|10|#7570b3|g__Edaphocola
+Mx_All_36	10	HV|0|10|#a6761d|g__Stenotrophomonas
+Mx_All_37	10	HV|0|10|#e6ab02|g__Sphingobium
+Mx_All_38	10	TR|0|10|#7570b3|g__Lacisediminihabitans
+Mx_All_39	10	TR|0|10|#e7298a|g__Lactiplantibacillus
+Mx_All_4	10	DI|0|10|#66a61e|g__Paenibacillus_E
+Mx_All_40	10	RE|0|10|#7570b3|g__Brevundimonas
+Mx_All_41	10	DI|0|10|#e6ab02|g__PALSA-1196
+Mx_All_42	10	HH|0|10|#d95f02|g__Pseudescherichia
+Mx_All_43	10	EL|0|10|#e7298a|g__Acinetobacter
+Mx_All_44	10	TR|0|10|#1b9e77|g__Hyphomicrobium_B
+Mx_All_45	10	HH|0|10|#666666|g__Rhizobium
+Mx_All_46	10	HV|0|10|#e6ab02|g__Sphingobium
+Mx_All_47	10	HV|0|10|#e6ab02|g__Sphingobium
+Mx_All_48	10	HV|0|10|#66a61e|g__Sphingobacterium
+Mx_All_49	10	EL|0|10|#e6ab02|g__Agrobacterium
+Mx_All_5	10	RE|0|10|#e6ab02|g__Chryseobacterium
+Mx_All_50	10	EL|0|10|#1b9e77|g__
+Mx_All_51	10	TR|0|10|#66a61e|g__Leifsonia
+Mx_All_52	10	HV|0|10|#a6761d|g__Stenotrophomonas
+Mx_All_53	10	TL|0|10|#a6761d|g__Flavobacterium
+Mx_All_54	10	HH|0|10|#e6ab02|g__Pseudomonas_E
+Mx_All_55	10	HV|0|10|#a6761d|g__Stenotrophomonas
+Mx_All_56	10	TL|0|10|#d95f02|g__Dyella
+Mx_All_57	10	HH|0|10|#e6ab02|g__Pseudomonas_E
+Mx_All_58	10	EL|0|10|#666666|g__Asticcacaulis
+Mx_All_59	10	TR|0|10|#7570b3|g__Lacisediminihabitans
+Mx_All_6	10	EL|0|10|#1b9e77|g__
+Mx_All_60	10	DI|0|10|#666666|g__Periweissella
+Mx_All_61	10	EL|0|10|#e7298a|g__Acinetobacter
+Mx_All_62	10	HV|0|10|#d95f02|g__Saccharomonospora
+Mx_All_63	10	RE|0|10|#7570b3|g__Brevundimonas
+Mx_All_64	10	TL|0|10|#e6ab02|g__Ewingella
+Mx_All_65	10	HH|0|10|#a6761d|g__Pseudoxanthomonas_A
+Mx_All_66	10	HV|0|10|#66a61e|g__Sphingobacterium
+Mx_All_67	10	EL|0|10|#a6761d|g__Arachidicoccus
+Mx_All_68	10	TR|0|10|#a6761d|g__Microbacterium
+Mx_All_69	10	EL|0|10|#a6761d|g__Arachidicoccus
+Mx_All_7	10	HV|0|10|#a6761d|g__Stenotrophomonas
+Mx_All_70	10	TL|0|10|#a6761d|g__Flavobacterium
+Mx_All_71	10	EL|0|10|#a6761d|g__Arachidicoccus
+Mx_All_72	10	EL|0|10|#1b9e77|g__
+Mx_All_73	10	HH|0|10|#e7298a|g__Pseudolysinimonas
+Mx_All_74	10	TR|0|10|#d95f02|g__Kosakonia
+Mx_All_75	10	DI|0|10|#e7298a|g__Oxalicibacterium
+Mx_All_76	10	TL|0|10|#666666|g__Hanamia
+Mx_All_77	10	RE|0|10|#a6761d|g__Citrobacter_A
+Mx_All_78	10	TL|0|10|#a6761d|g__Flavobacterium
+Mx_All_79	10	RE|0|10|#e7298a|g__Castellaniella
+Mx_All_8	10	TL|0|10|#d95f02|g__Dyella
+Mx_All_80	10	TR|0|10|#666666|g__Mycobacterium
+Mx_All_81	10	EL|0|10|#1b9e77|g__
+Mx_All_82	10	TL|0|10|#e7298a|g__Elizabethkingia
+Mx_All_83	10	TL|0|10|#d95f02|g__Dyella
+Mx_All_84	10	DI|0|10|#a6761d|g__Pedobacter
+Mx_All_85	10	EL|0|10|#7570b3|g__Acidovorax
+Mx_All_87	10	HH|0|10|#1b9e77|g__Pristimantibacillus
+Mx_All_88	10	EL|0|10|#e7298a|g__Acinetobacter
+Mx_All_89	10	HV|0|10|#1b9e77|g__Rhodanobacter
+Mx_All_9	10	TL|0|10|#1b9e77|g__Dyadobacter
+Mx_All_90	10	TR|0|10|#a6761d|g__Microbacterium
+Mx_All_91	10	HV|0|10|#7570b3|g__Salinicoccus
+Mx_All_92	10	HH|0|10|#e6ab02|g__Pseudomonas_E

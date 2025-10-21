@@ -1,0 +1,42 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+BORDER_WIDTH	0
+COLOR	#bebada
+DATASET_LABEL	cluster_members
+LEGEND_COLORS	#1b9e77	#d95f02	#7570b3
+LEGEND_LABELS	1	2	3
+LEGEND_SHAPES	1	1	1
+LEGEND_TITLE	cluster members
+MARGIN	5
+STRIP_WIDTH	25
+DATA
+Mx_All_1	#1b9e77	1
+Mx_All_10	#1b9e77	1
+Mx_All_11	#1b9e77	1
+Mx_All_13	#1b9e77	1
+Mx_All_14	#1b9e77	1
+Mx_All_15	#1b9e77	1
+Mx_All_16	#1b9e77	1
+Mx_All_17	#7570b3	3
+Mx_All_19	#1b9e77	1
+Mx_All_2	#7570b3	3
+Mx_All_20	#d95f02	2
+Mx_All_21	#1b9e77	1
+Mx_All_22	#1b9e77	1
+Mx_All_23	#1b9e77	1
+Mx_All_24	#1b9e77	1
+Mx_All_25	#7570b3	3
+Mx_All_26	#1b9e77	1
+Mx_All_28	#1b9e77	1
+Mx_All_29	#1b9e77	1
+Mx_All_30	#1b9e77	1
+Mx_All_34	#1b9e77	1
+Mx_All_35	#1b9e77	1
+Mx_All_36	#1b9e77	1
+Mx_All_37	#1b9e77	1
+Mx_All_4	#1b9e77	1
+Mx_All_5	#1b9e77	1
+Mx_All_6	#1b9e77	1
+Mx_All_7	#1b9e77	1
+Mx_All_8	#1b9e77	1
+Mx_All_9	#1b9e77	1

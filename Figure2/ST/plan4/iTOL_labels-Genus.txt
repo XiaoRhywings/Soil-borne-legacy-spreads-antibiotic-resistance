@@ -1,0 +1,33 @@
+LABELS
+SEPARATOR TAB
+DATA
+Mx_All_1	g__CABHOJ01
+Mx_All_10	g__Stenotrophomonas
+Mx_All_11	g__Trinickia
+Mx_All_13	g__JALRBM01
+Mx_All_14	g__Chryseolinea
+Mx_All_15	g__
+Mx_All_16	g__Pantoea
+Mx_All_17	g__Pantoea
+Mx_All_19	g__Allorhizobium
+Mx_All_2	g__
+Mx_All_20	g__Lacibacter
+Mx_All_21	g__Cellvibrio
+Mx_All_22	g__Rahnella
+Mx_All_23	g__Rouxiella
+Mx_All_24	g__
+Mx_All_25	g__
+Mx_All_26	g__FW021-bin31
+Mx_All_28	g__UBA11358
+Mx_All_29	g__Niabella
+Mx_All_30	g__Pantoea
+Mx_All_34	g__Agrobacterium
+Mx_All_35	g__Dyadobacter
+Mx_All_36	g__Cellvibrio
+Mx_All_37	g__Rhizobium
+Mx_All_4	g__
+Mx_All_5	g__Pseudosphingobacterium
+Mx_All_6	g__Conexibacter
+Mx_All_7	g__
+Mx_All_8	g__
+Mx_All_9	g__Flavobacterium

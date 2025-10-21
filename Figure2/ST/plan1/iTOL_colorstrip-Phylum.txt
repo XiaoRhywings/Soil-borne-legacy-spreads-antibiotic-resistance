@@ -1,0 +1,42 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+BORDER_WIDTH	0.5
+COLOR	#bebada
+DATASET_LABEL	Phylum
+LEGEND_COLORS	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c
+LEGEND_LABELS	p__Actinomycetota	p__Bacteroidota	p__Chlamydiota	p__Patescibacteria	p__Pseudomonadota	p__Verrucomicrobiota
+LEGEND_SHAPES	1	1	1	1	1	1
+LEGEND_TITLE	Phylum
+MARGIN	5
+STRIP_WIDTH	25
+DATA
+Mx_All_1	#fb9a99	p__Pseudomonadota
+Mx_All_10	#fb9a99	p__Pseudomonadota
+Mx_All_11	#fb9a99	p__Pseudomonadota
+Mx_All_13	#33a02c	p__Patescibacteria
+Mx_All_14	#1f78b4	p__Bacteroidota
+Mx_All_15	#1f78b4	p__Bacteroidota
+Mx_All_16	#fb9a99	p__Pseudomonadota
+Mx_All_17	#fb9a99	p__Pseudomonadota
+Mx_All_19	#fb9a99	p__Pseudomonadota
+Mx_All_2	#fb9a99	p__Pseudomonadota
+Mx_All_20	#1f78b4	p__Bacteroidota
+Mx_All_21	#fb9a99	p__Pseudomonadota
+Mx_All_22	#fb9a99	p__Pseudomonadota
+Mx_All_23	#fb9a99	p__Pseudomonadota
+Mx_All_24	#b2df8a	p__Chlamydiota
+Mx_All_25	#fb9a99	p__Pseudomonadota
+Mx_All_26	#1f78b4	p__Bacteroidota
+Mx_All_28	#e31a1c	p__Verrucomicrobiota
+Mx_All_29	#1f78b4	p__Bacteroidota
+Mx_All_30	#fb9a99	p__Pseudomonadota
+Mx_All_34	#fb9a99	p__Pseudomonadota
+Mx_All_35	#1f78b4	p__Bacteroidota
+Mx_All_36	#fb9a99	p__Pseudomonadota
+Mx_All_37	#fb9a99	p__Pseudomonadota
+Mx_All_4	#fb9a99	p__Pseudomonadota
+Mx_All_5	#1f78b4	p__Bacteroidota
+Mx_All_6	#a6cee3	p__Actinomycetota
+Mx_All_7	#1f78b4	p__Bacteroidota
+Mx_All_8	#33a02c	p__Patescibacteria
+Mx_All_9	#1f78b4	p__Bacteroidota

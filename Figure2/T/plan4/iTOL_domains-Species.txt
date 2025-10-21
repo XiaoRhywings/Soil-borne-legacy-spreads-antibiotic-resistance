@@ -1,0 +1,107 @@
+DATASET_DOMAINS
+SEPARATOR TAB
+BACKBONE_COLOR	#FFFFFF
+BACKBONE_HEIGHT	0
+BORDER_WIDTH	0
+COLOR	#bebada
+DATASET_LABEL	Species
+HEIGHT_FACTOR	1
+LEGEND_COLORS	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#fdbf6f	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#fdbf6f	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#fdbf6f	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#fdbf6f	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#fdbf6f	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#fdbf6f	#a6cee3	#1f78b4
+LEGEND_LABELS	s__	s__Acinetobacter johnsonii	s__Acinetobacter soli	s__Aeromonas media	s__Agrobacterium rhizogenes_A	s__Arachidicoccus ginsenosidivorans	s__Brevundimonas sp002479495	s__Brevundimonas sp022712235	s__Chishuiella sp002484335	s__Chryseobacterium sp013184525	s__Chryseobacterium sp024399315	s__Citrobacter_A farmeri	s__Corynebacterium sputi	s__Dyadobacter fermentans_A	s__Dyella jiangningensis	s__Elizabethkingia miricola	s__Enterobacter asburiae_B	s__Ewingella americana	s__Flavobacterium lindanitolerans	s__Kosakonia cowanii	s__Lactiplantibacillus plantarum	s__Leuconostoc pseudomesenteroides	s__Microbacterium sp002257455	s__Microbacterium sp002979415	s__Microbacterium sp021341785	s__Mycobacterium peregrinum_B	s__Novosphingobium sp004342985	s__Ochrobactrum anthropi	s__Periweissella ghanensis	s__Pristimantibacillus agaridevorans	s__Pseudescherichia vulneris	s__Pseudomonas sp000349845	s__Pseudomonas_E asiatica	s__Pseudomonas_E azotoformans	s__Pseudomonas_E mendocina	s__Rhizobium sp017741935	s__Rhodanobacter glycinis	s__Saccharomonospora viridis	s__Shinella zoogloeoides_A	s__Sphingobacterium puteale	s__Stenotrophomonas daejeonensis	s__Stenotrophomonas maltophilia_A	s__Stenotrophomonas sp003086775	s__Stenotrophomonas sp004348115
+LEGEND_SHAPES	EL	EL	EL	EL	EL	EL	EL	RE	RE	RE	RE	RE	RE	RE	TL	TL	TL	TL	TL	TL	TL	TR	TR	TR	TR	TR	TR	TR	DI	DI	DI	DI	DI	DI	DI	HH	HH	HH	HH	HH	HH	HH	HV	HV
+LEGEND_TITLE	Species
+MARGIN	5
+SHOW_DOMAIN_LABELS	0
+WIDTH	25
+DATA
+Mx_All_1	10	TR|0|10|#b2df8a|s__Microbacterium sp002979415
+Mx_All_10	10	EL|0|10|#a6cee3|s__
+Mx_All_11	10	EL|0|10|#a6cee3|s__
+Mx_All_12	10	HH|0|10|#fdbf6f|s__Stenotrophomonas maltophilia_A
+Mx_All_13	10	TR|0|10|#a6cee3|s__Leuconostoc pseudomesenteroides
+Mx_All_14	10	EL|0|10|#33a02c|s__Aeromonas media
+Mx_All_15	10	EL|0|10|#a6cee3|s__
+Mx_All_16	10	EL|0|10|#a6cee3|s__
+Mx_All_17	10	DI|0|10|#33a02c|s__Pseudomonas sp000349845
+Mx_All_18	10	EL|0|10|#a6cee3|s__
+Mx_All_19	10	EL|0|10|#a6cee3|s__
+Mx_All_2	10	EL|0|10|#a6cee3|s__
+Mx_All_20	10	TL|0|10|#b2df8a|s__Enterobacter asburiae_B
+Mx_All_21	10	EL|0|10|#a6cee3|s__
+Mx_All_22	10	RE|0|10|#33a02c|s__Chryseobacterium sp024399315
+Mx_All_23	10	RE|0|10|#1f78b4|s__Chishuiella sp002484335
+Mx_All_24	10	HH|0|10|#33a02c|s__Shinella zoogloeoides_A
+Mx_All_25	10	EL|0|10|#a6cee3|s__
+Mx_All_26	10	EL|0|10|#a6cee3|s__
+Mx_All_27	10	RE|0|10|#b2df8a|s__Chryseobacterium sp013184525
+Mx_All_28	10	EL|0|10|#a6cee3|s__
+Mx_All_29	10	EL|0|10|#a6cee3|s__
+Mx_All_3	10	RE|0|10|#e31a1c|s__Corynebacterium sputi
+Mx_All_30	10	EL|0|10|#a6cee3|s__
+Mx_All_31	10	EL|0|10|#a6cee3|s__
+Mx_All_32	10	TR|0|10|#fdbf6f|s__Ochrobactrum anthropi
+Mx_All_33	10	EL|0|10|#a6cee3|s__
+Mx_All_34	10	TR|0|10|#e31a1c|s__Novosphingobium sp004342985
+Mx_All_35	10	EL|0|10|#a6cee3|s__
+Mx_All_36	10	HV|0|10|#a6cee3|s__Stenotrophomonas sp003086775
+Mx_All_37	10	EL|0|10|#a6cee3|s__
+Mx_All_38	10	EL|0|10|#a6cee3|s__
+Mx_All_39	10	TL|0|10|#fdbf6f|s__Lactiplantibacillus plantarum
+Mx_All_4	10	EL|0|10|#a6cee3|s__
+Mx_All_40	10	EL|0|10|#fdbf6f|s__Brevundimonas sp002479495
+Mx_All_41	10	EL|0|10|#a6cee3|s__
+Mx_All_42	10	DI|0|10|#b2df8a|s__Pseudescherichia vulneris
+Mx_All_43	10	EL|0|10|#a6cee3|s__
+Mx_All_44	10	EL|0|10|#a6cee3|s__
+Mx_All_45	10	HH|0|10|#a6cee3|s__Rhizobium sp017741935
+Mx_All_46	10	EL|0|10|#a6cee3|s__
+Mx_All_47	10	EL|0|10|#a6cee3|s__
+Mx_All_48	10	HH|0|10|#fb9a99|s__Sphingobacterium puteale
+Mx_All_49	10	EL|0|10|#fb9a99|s__Agrobacterium rhizogenes_A
+Mx_All_5	10	EL|0|10|#a6cee3|s__
+Mx_All_50	10	EL|0|10|#a6cee3|s__
+Mx_All_51	10	EL|0|10|#a6cee3|s__
+Mx_All_52	10	EL|0|10|#a6cee3|s__
+Mx_All_53	10	EL|0|10|#a6cee3|s__
+Mx_All_54	10	DI|0|10|#e31a1c|s__Pseudomonas_E azotoformans
+Mx_All_55	10	HV|0|10|#1f78b4|s__Stenotrophomonas sp004348115
+Mx_All_56	10	EL|0|10|#a6cee3|s__
+Mx_All_57	10	DI|0|10|#fb9a99|s__Pseudomonas_E asiatica
+Mx_All_58	10	EL|0|10|#a6cee3|s__
+Mx_All_59	10	EL|0|10|#a6cee3|s__
+Mx_All_6	10	EL|0|10|#a6cee3|s__
+Mx_All_60	10	DI|0|10|#a6cee3|s__Periweissella ghanensis
+Mx_All_61	10	EL|0|10|#1f78b4|s__Acinetobacter johnsonii
+Mx_All_62	10	HH|0|10|#b2df8a|s__Saccharomonospora viridis
+Mx_All_63	10	RE|0|10|#a6cee3|s__Brevundimonas sp022712235
+Mx_All_64	10	TL|0|10|#33a02c|s__Ewingella americana
+Mx_All_65	10	EL|0|10|#a6cee3|s__
+Mx_All_66	10	EL|0|10|#a6cee3|s__
+Mx_All_67	10	EL|0|10|#a6cee3|s__
+Mx_All_68	10	TR|0|10|#33a02c|s__Microbacterium sp021341785
+Mx_All_69	10	EL|0|10|#a6cee3|s__
+Mx_All_7	10	HH|0|10|#e31a1c|s__Stenotrophomonas daejeonensis
+Mx_All_70	10	TL|0|10|#fb9a99|s__Flavobacterium lindanitolerans
+Mx_All_71	10	EL|0|10|#e31a1c|s__Arachidicoccus ginsenosidivorans
+Mx_All_72	10	EL|0|10|#a6cee3|s__
+Mx_All_73	10	EL|0|10|#a6cee3|s__
+Mx_All_74	10	TL|0|10|#e31a1c|s__Kosakonia cowanii
+Mx_All_75	10	EL|0|10|#a6cee3|s__
+Mx_All_76	10	EL|0|10|#a6cee3|s__
+Mx_All_77	10	RE|0|10|#fb9a99|s__Citrobacter_A farmeri
+Mx_All_78	10	EL|0|10|#a6cee3|s__
+Mx_All_79	10	EL|0|10|#a6cee3|s__
+Mx_All_8	10	TL|0|10|#a6cee3|s__Dyella jiangningensis
+Mx_All_80	10	TR|0|10|#fb9a99|s__Mycobacterium peregrinum_B
+Mx_All_81	10	EL|0|10|#a6cee3|s__
+Mx_All_82	10	TL|0|10|#1f78b4|s__Elizabethkingia miricola
+Mx_All_83	10	EL|0|10|#a6cee3|s__
+Mx_All_84	10	EL|0|10|#a6cee3|s__
+Mx_All_85	10	EL|0|10|#a6cee3|s__
+Mx_All_87	10	DI|0|10|#1f78b4|s__Pristimantibacillus agaridevorans
+Mx_All_88	10	EL|0|10|#b2df8a|s__Acinetobacter soli
+Mx_All_89	10	HH|0|10|#1f78b4|s__Rhodanobacter glycinis
+Mx_All_9	10	RE|0|10|#fdbf6f|s__Dyadobacter fermentans_A
+Mx_All_90	10	TR|0|10|#1f78b4|s__Microbacterium sp002257455
+Mx_All_91	10	EL|0|10|#a6cee3|s__
+Mx_All_92	10	DI|0|10|#fdbf6f|s__Pseudomonas_E mendocina

@@ -1,0 +1,42 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+BORDER_WIDTH	0.5
+COLOR	#bebada
+DATASET_LABEL	Class
+LEGEND_COLORS	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#fdbf6f
+LEGEND_LABELS	c__Alphaproteobacteria	c__Bacteroidia	c__Chlamydiia	c__Gammaproteobacteria	c__Saccharimonadia	c__Thermoleophilia	c__Verrucomicrobiae
+LEGEND_SHAPES	1	1	1	1	1	1	1
+LEGEND_TITLE	Class
+MARGIN	5
+STRIP_WIDTH	25
+DATA
+Mx_All_1	#33a02c	c__Gammaproteobacteria
+Mx_All_10	#33a02c	c__Gammaproteobacteria
+Mx_All_11	#33a02c	c__Gammaproteobacteria
+Mx_All_13	#fb9a99	c__Saccharimonadia
+Mx_All_14	#1f78b4	c__Bacteroidia
+Mx_All_15	#1f78b4	c__Bacteroidia
+Mx_All_16	#33a02c	c__Gammaproteobacteria
+Mx_All_17	#33a02c	c__Gammaproteobacteria
+Mx_All_19	#a6cee3	c__Alphaproteobacteria
+Mx_All_2	#33a02c	c__Gammaproteobacteria
+Mx_All_20	#1f78b4	c__Bacteroidia
+Mx_All_21	#33a02c	c__Gammaproteobacteria
+Mx_All_22	#33a02c	c__Gammaproteobacteria
+Mx_All_23	#33a02c	c__Gammaproteobacteria
+Mx_All_24	#b2df8a	c__Chlamydiia
+Mx_All_25	#a6cee3	c__Alphaproteobacteria
+Mx_All_26	#1f78b4	c__Bacteroidia
+Mx_All_28	#fdbf6f	c__Verrucomicrobiae
+Mx_All_29	#1f78b4	c__Bacteroidia
+Mx_All_30	#33a02c	c__Gammaproteobacteria
+Mx_All_34	#a6cee3	c__Alphaproteobacteria
+Mx_All_35	#1f78b4	c__Bacteroidia
+Mx_All_36	#33a02c	c__Gammaproteobacteria
+Mx_All_37	#a6cee3	c__Alphaproteobacteria
+Mx_All_4	#33a02c	c__Gammaproteobacteria
+Mx_All_5	#1f78b4	c__Bacteroidia
+Mx_All_6	#e31a1c	c__Thermoleophilia
+Mx_All_7	#1f78b4	c__Bacteroidia
+Mx_All_8	#fb9a99	c__Saccharimonadia
+Mx_All_9	#1f78b4	c__Bacteroidia

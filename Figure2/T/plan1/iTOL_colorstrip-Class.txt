@@ -1,0 +1,103 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+BORDER_WIDTH	0.5
+COLOR	#bebada
+DATASET_LABEL	Class
+LEGEND_COLORS	#e41a1c	#377eb8	#4daf4a	#984ea3	#ff7f00	#ffff33	#a65628	#f781bf	#999999
+LEGEND_LABELS	c__Actinomycetia	c__Alphaproteobacteria	c__Bacilli	c__Bacteroidia	c__Bdellovibrionia	c__Chloroflexia	c__Gammaproteobacteria	c__Saccharimonadia	c__Thermoleophilia
+LEGEND_SHAPES	1	1	1	1	1	1	1	1	1
+LEGEND_TITLE	Class
+MARGIN	5
+STRIP_WIDTH	25
+DATA
+Mx_All_1	#e41a1c	c__Actinomycetia
+Mx_All_10	#ffff33	c__Chloroflexia
+Mx_All_11	#377eb8	c__Alphaproteobacteria
+Mx_All_12	#a65628	c__Gammaproteobacteria
+Mx_All_13	#4daf4a	c__Bacilli
+Mx_All_14	#a65628	c__Gammaproteobacteria
+Mx_All_15	#e41a1c	c__Actinomycetia
+Mx_All_16	#e41a1c	c__Actinomycetia
+Mx_All_17	#a65628	c__Gammaproteobacteria
+Mx_All_18	#377eb8	c__Alphaproteobacteria
+Mx_All_19	#377eb8	c__Alphaproteobacteria
+Mx_All_2	#984ea3	c__Bacteroidia
+Mx_All_20	#a65628	c__Gammaproteobacteria
+Mx_All_21	#377eb8	c__Alphaproteobacteria
+Mx_All_22	#984ea3	c__Bacteroidia
+Mx_All_23	#984ea3	c__Bacteroidia
+Mx_All_24	#377eb8	c__Alphaproteobacteria
+Mx_All_25	#ff7f00	c__Bdellovibrionia
+Mx_All_26	#e41a1c	c__Actinomycetia
+Mx_All_27	#984ea3	c__Bacteroidia
+Mx_All_28	#a65628	c__Gammaproteobacteria
+Mx_All_29	#999999	c__Thermoleophilia
+Mx_All_3	#e41a1c	c__Actinomycetia
+Mx_All_30	#999999	c__Thermoleophilia
+Mx_All_31	#984ea3	c__Bacteroidia
+Mx_All_32	#377eb8	c__Alphaproteobacteria
+Mx_All_33	#a65628	c__Gammaproteobacteria
+Mx_All_34	#377eb8	c__Alphaproteobacteria
+Mx_All_35	#984ea3	c__Bacteroidia
+Mx_All_36	#a65628	c__Gammaproteobacteria
+Mx_All_37	#377eb8	c__Alphaproteobacteria
+Mx_All_38	#e41a1c	c__Actinomycetia
+Mx_All_39	#4daf4a	c__Bacilli
+Mx_All_4	#4daf4a	c__Bacilli
+Mx_All_40	#377eb8	c__Alphaproteobacteria
+Mx_All_41	#a65628	c__Gammaproteobacteria
+Mx_All_42	#a65628	c__Gammaproteobacteria
+Mx_All_43	#a65628	c__Gammaproteobacteria
+Mx_All_44	#377eb8	c__Alphaproteobacteria
+Mx_All_45	#377eb8	c__Alphaproteobacteria
+Mx_All_46	#377eb8	c__Alphaproteobacteria
+Mx_All_47	#377eb8	c__Alphaproteobacteria
+Mx_All_48	#984ea3	c__Bacteroidia
+Mx_All_49	#377eb8	c__Alphaproteobacteria
+Mx_All_5	#984ea3	c__Bacteroidia
+Mx_All_50	#a65628	c__Gammaproteobacteria
+Mx_All_51	#e41a1c	c__Actinomycetia
+Mx_All_52	#a65628	c__Gammaproteobacteria
+Mx_All_53	#984ea3	c__Bacteroidia
+Mx_All_54	#a65628	c__Gammaproteobacteria
+Mx_All_55	#a65628	c__Gammaproteobacteria
+Mx_All_56	#a65628	c__Gammaproteobacteria
+Mx_All_57	#a65628	c__Gammaproteobacteria
+Mx_All_58	#377eb8	c__Alphaproteobacteria
+Mx_All_59	#e41a1c	c__Actinomycetia
+Mx_All_6	#377eb8	c__Alphaproteobacteria
+Mx_All_60	#4daf4a	c__Bacilli
+Mx_All_61	#a65628	c__Gammaproteobacteria
+Mx_All_62	#e41a1c	c__Actinomycetia
+Mx_All_63	#377eb8	c__Alphaproteobacteria
+Mx_All_64	#a65628	c__Gammaproteobacteria
+Mx_All_65	#a65628	c__Gammaproteobacteria
+Mx_All_66	#984ea3	c__Bacteroidia
+Mx_All_67	#984ea3	c__Bacteroidia
+Mx_All_68	#e41a1c	c__Actinomycetia
+Mx_All_69	#984ea3	c__Bacteroidia
+Mx_All_7	#a65628	c__Gammaproteobacteria
+Mx_All_70	#984ea3	c__Bacteroidia
+Mx_All_71	#984ea3	c__Bacteroidia
+Mx_All_72	#e41a1c	c__Actinomycetia
+Mx_All_73	#e41a1c	c__Actinomycetia
+Mx_All_74	#a65628	c__Gammaproteobacteria
+Mx_All_75	#a65628	c__Gammaproteobacteria
+Mx_All_76	#984ea3	c__Bacteroidia
+Mx_All_77	#a65628	c__Gammaproteobacteria
+Mx_All_78	#984ea3	c__Bacteroidia
+Mx_All_79	#a65628	c__Gammaproteobacteria
+Mx_All_8	#a65628	c__Gammaproteobacteria
+Mx_All_80	#e41a1c	c__Actinomycetia
+Mx_All_81	#f781bf	c__Saccharimonadia
+Mx_All_82	#984ea3	c__Bacteroidia
+Mx_All_83	#a65628	c__Gammaproteobacteria
+Mx_All_84	#984ea3	c__Bacteroidia
+Mx_All_85	#a65628	c__Gammaproteobacteria
+Mx_All_87	#4daf4a	c__Bacilli
+Mx_All_88	#a65628	c__Gammaproteobacteria
+Mx_All_89	#a65628	c__Gammaproteobacteria
+Mx_All_9	#984ea3	c__Bacteroidia
+Mx_All_90	#e41a1c	c__Actinomycetia
+Mx_All_91	#4daf4a	c__Bacilli
+Mx_All_92	#a65628	c__Gammaproteobacteria

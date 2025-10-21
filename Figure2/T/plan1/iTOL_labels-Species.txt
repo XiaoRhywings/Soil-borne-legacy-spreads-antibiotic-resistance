@@ -1,0 +1,94 @@
+LABELS
+SEPARATOR TAB
+DATA
+Mx_All_1	s__Microbacterium sp002979415
+Mx_All_10	s__
+Mx_All_11	s__
+Mx_All_12	s__Stenotrophomonas maltophilia_A
+Mx_All_13	s__Leuconostoc pseudomesenteroides
+Mx_All_14	s__Aeromonas media
+Mx_All_15	s__
+Mx_All_16	s__
+Mx_All_17	s__Pseudomonas sp000349845
+Mx_All_18	s__
+Mx_All_19	s__
+Mx_All_2	s__
+Mx_All_20	s__Enterobacter asburiae_B
+Mx_All_21	s__
+Mx_All_22	s__Chryseobacterium sp024399315
+Mx_All_23	s__Chishuiella sp002484335
+Mx_All_24	s__Shinella zoogloeoides_A
+Mx_All_25	s__
+Mx_All_26	s__
+Mx_All_27	s__Chryseobacterium sp013184525
+Mx_All_28	s__
+Mx_All_29	s__
+Mx_All_3	s__Corynebacterium sputi
+Mx_All_30	s__
+Mx_All_31	s__
+Mx_All_32	s__Ochrobactrum anthropi
+Mx_All_33	s__
+Mx_All_34	s__Novosphingobium sp004342985
+Mx_All_35	s__
+Mx_All_36	s__Stenotrophomonas sp003086775
+Mx_All_37	s__
+Mx_All_38	s__
+Mx_All_39	s__Lactiplantibacillus plantarum
+Mx_All_4	s__
+Mx_All_40	s__Brevundimonas sp002479495
+Mx_All_41	s__
+Mx_All_42	s__Pseudescherichia vulneris
+Mx_All_43	s__
+Mx_All_44	s__
+Mx_All_45	s__Rhizobium sp017741935
+Mx_All_46	s__
+Mx_All_47	s__
+Mx_All_48	s__Sphingobacterium puteale
+Mx_All_49	s__Agrobacterium rhizogenes_A
+Mx_All_5	s__
+Mx_All_50	s__
+Mx_All_51	s__
+Mx_All_52	s__
+Mx_All_53	s__
+Mx_All_54	s__Pseudomonas_E azotoformans
+Mx_All_55	s__Stenotrophomonas sp004348115
+Mx_All_56	s__
+Mx_All_57	s__Pseudomonas_E asiatica
+Mx_All_58	s__
+Mx_All_59	s__
+Mx_All_6	s__
+Mx_All_60	s__Periweissella ghanensis
+Mx_All_61	s__Acinetobacter johnsonii
+Mx_All_62	s__Saccharomonospora viridis
+Mx_All_63	s__Brevundimonas sp022712235
+Mx_All_64	s__Ewingella americana
+Mx_All_65	s__
+Mx_All_66	s__
+Mx_All_67	s__
+Mx_All_68	s__Microbacterium sp021341785
+Mx_All_69	s__
+Mx_All_7	s__Stenotrophomonas daejeonensis
+Mx_All_70	s__Flavobacterium lindanitolerans
+Mx_All_71	s__Arachidicoccus ginsenosidivorans
+Mx_All_72	s__
+Mx_All_73	s__
+Mx_All_74	s__Kosakonia cowanii
+Mx_All_75	s__
+Mx_All_76	s__
+Mx_All_77	s__Citrobacter_A farmeri
+Mx_All_78	s__
+Mx_All_79	s__
+Mx_All_8	s__Dyella jiangningensis
+Mx_All_80	s__Mycobacterium peregrinum_B
+Mx_All_81	s__
+Mx_All_82	s__Elizabethkingia miricola
+Mx_All_83	s__
+Mx_All_84	s__
+Mx_All_85	s__
+Mx_All_87	s__Pristimantibacillus agaridevorans
+Mx_All_88	s__Acinetobacter soli
+Mx_All_89	s__Rhodanobacter glycinis
+Mx_All_9	s__Dyadobacter fermentans_A
+Mx_All_90	s__Microbacterium sp002257455
+Mx_All_91	s__
+Mx_All_92	s__Pseudomonas_E mendocina

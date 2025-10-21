@@ -1,0 +1,42 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+BORDER_WIDTH	0.5
+COLOR	#bebada
+DATASET_LABEL	Family
+LEGEND_COLORS	#697bc5	#5e9742	#6641c0	#7bdc57	#c954c9	#4d4040	#4d2b62	#73d6ac	#d6493d	#75adbe	#c54883	#526339	#caca9b	#7b332e	#cfcf49	#c89dc8	#c58738	#c78980
+LEGEND_LABELS	f__Burkholderiaceae	f__Cellvibrionaceae	f__Chitinophagaceae	f__Cyclobacteriaceae	f__Enterobacteriaceae	f__Flavobacteriaceae	f__Methylophilaceae	f__Rhabdochlamydiaceae	f__Rhizobiaceae	f__Solirubrobacteraceae	f__Sphingobacteriaceae	f__Spirosomaceae	f__Spongiibacteraceae	f__UBA11358	f__UBA1547	f__UBA4665	f__UBA8317	f__Xanthomonadaceae
+LEGEND_SHAPES	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+LEGEND_TITLE	Family
+MARGIN	5
+STRIP_WIDTH	25
+DATA
+Mx_All_1	#4d2b62	f__Methylophilaceae
+Mx_All_10	#c78980	f__Xanthomonadaceae
+Mx_All_11	#697bc5	f__Burkholderiaceae
+Mx_All_13	#cfcf49	f__UBA1547
+Mx_All_14	#7bdc57	f__Cyclobacteriaceae
+Mx_All_15	#7bdc57	f__Cyclobacteriaceae
+Mx_All_16	#c954c9	f__Enterobacteriaceae
+Mx_All_17	#c954c9	f__Enterobacteriaceae
+Mx_All_19	#d6493d	f__Rhizobiaceae
+Mx_All_2	#caca9b	f__Spongiibacteraceae
+Mx_All_20	#6641c0	f__Chitinophagaceae
+Mx_All_21	#5e9742	f__Cellvibrionaceae
+Mx_All_22	#c954c9	f__Enterobacteriaceae
+Mx_All_23	#c954c9	f__Enterobacteriaceae
+Mx_All_24	#73d6ac	f__Rhabdochlamydiaceae
+Mx_All_25	#c58738	f__UBA8317
+Mx_All_26	#6641c0	f__Chitinophagaceae
+Mx_All_28	#7b332e	f__UBA11358
+Mx_All_29	#6641c0	f__Chitinophagaceae
+Mx_All_30	#c954c9	f__Enterobacteriaceae
+Mx_All_34	#d6493d	f__Rhizobiaceae
+Mx_All_35	#526339	f__Spirosomaceae
+Mx_All_36	#5e9742	f__Cellvibrionaceae
+Mx_All_37	#d6493d	f__Rhizobiaceae
+Mx_All_4	#caca9b	f__Spongiibacteraceae
+Mx_All_5	#c54883	f__Sphingobacteriaceae
+Mx_All_6	#75adbe	f__Solirubrobacteraceae
+Mx_All_7	#6641c0	f__Chitinophagaceae
+Mx_All_8	#c89dc8	f__UBA4665
+Mx_All_9	#4d4040	f__Flavobacteriaceae

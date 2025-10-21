@@ -1,0 +1,92 @@
+ID	Domain	Phylum	Class	Order	Family	Genus	Species	score	completeness	contamination	strain_heterogeneity	size	N50	cluster_members
+Mx_All_1	d__Bacteria	p__Actinomycetota	c__Actinomycetia	o__Actinomycetales	f__Microbacteriaceae	g__Microbacterium	s__Microbacterium sp002979415	58.410137793790256	75.63	4.59	80.0	3503204	13070	1
+Mx_All_10	d__Bacteria	p__Chloroflexota	c__Chloroflexia	o__Thermomicrobiales	f__Thermomicrobiaceae	g__Nitrolancea	s__	54.0664716262043	81.06	5.92	14.29	3542733	3319	1
+Mx_All_11	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Rhizobiales	f__Xanthobacteraceae	g__Pseudolabrys	s__	84.36918923240826	95.15	3.01	60.0	3507578	84407	1
+Mx_All_12	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Xanthomonadales	f__Xanthomonadaceae	g__Stenotrophomonas	s__Stenotrophomonas maltophilia_A	70.67225643124722	71.15	0.63	66.67	3183387	31950	1
+Mx_All_13	d__Bacteria	p__Bacillota	c__Bacilli	o__Lactobacillales	f__Lactobacillaceae	g__Leuconostoc	s__Leuconostoc pseudomesenteroides	64.05475617358383	97.71	8.86	95.83	1981858	20344	1
+Mx_All_14	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Enterobacterales_A	f__Aeromonadaceae	g__Aeromonas	s__Aeromonas media	52.08052786694067	77.18	6.38	77.78	3506032	4746	1
+Mx_All_15	d__Bacteria	p__Actinomycetota	c__Actinomycetia	o__Actinomycetales	f__Microbacteriaceae	g__Microbacterium	s__	72.01178461854212	81.93	2.69	58.33	2985777	8422	1
+Mx_All_16	d__Bacteria	p__Actinomycetota	c__Actinomycetia	o__Actinomycetales	f__Microbacteriaceae	g__Microbacterium	s__	89.46361192761326	97.71	2.5	71.43	3178386	86243	1
+Mx_All_17	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Pseudomonadales	f__Pseudomonadaceae	g__Pseudomonas	s__Pseudomonas sp000349845	65.11694269420892	80.72	4.12	74.29	4717562	7454	1
+Mx_All_18	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Sphingomonadales	f__Sphingomonadaceae	g__Novosphingobium	s__	72.86777711612122	95.0	6.09	94.44	3664745	135757	1
+Mx_All_19	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Acetobacterales	f__Acetobacteraceae	g__Acetobacter	s__	68.39990325688767	71.66	1.09	33.33	1732800	4500	1
+Mx_All_2	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Flavobacteriales	f__Weeksellaceae	g__Chryseobacterium	s__	88.35777110622976	94.11	1.96	80.0	4797578	91105	1
+Mx_All_20	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Enterobacterales	f__Enterobacteriaceae	g__Enterobacter	s__Enterobacter asburiae_B	98.85109347754049	99.92	0.77	0.0	4556340	364911	1
+Mx_All_21	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Rhizobiales	f__Hyphomicrobiaceae	g__Hyphomicrobium_B	s__	47.782765922554674	70.66	6.1	92.86	3026114	8253	1
+Mx_All_22	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Flavobacteriales	f__Weeksellaceae	g__Chryseobacterium	s__Chryseobacterium sp024399315	87.31314152418388	99.05	3.43	83.33	5210003	128779	1
+Mx_All_23	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Flavobacteriales	f__Weeksellaceae	g__Chishuiella	s__Chishuiella sp002484335	74.86028650153344	77.49	1.08	100.0	2999507	2402	1
+Mx_All_24	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Rhizobiales	f__Rhizobiaceae	g__Shinella	s__Shinella zoogloeoides_A	50.54109783210314	80.78	7.88	90.62	4354481	10977	1
+Mx_All_25	d__Bacteria	p__Bdellovibrionota	c__Bdellovibrionia	o__Bdellovibrionales	f__Bdellovibrionaceae	g__Bdellovibrio	s__	77.3795295556759	96.4	5.41	100.0	4233126	173404	1
+Mx_All_26	d__Bacteria	p__Actinomycetota	c__Actinomycetia	o__Mycobacteriales	f__Mycobacteriaceae	g__Corynebacterium	s__	64.65350811736566	83.79	4.67	50.0	2952509	5715	1
+Mx_All_27	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Flavobacteriales	f__Weeksellaceae	g__Chryseobacterium	s__Chryseobacterium sp013184525	67.83111026413967	74.48	1.72	0.0	4410141	7984	1
+Mx_All_28	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Enterobacterales	f__Enterobacteriaceae	g__Tatumella	s__	52.60584720677885	84.48	8.62	100.0	3786550	162815	1
+Mx_All_29	d__Bacteria	p__Actinomycetota	c__Thermoleophilia	o__Solirubrobacterales	f__70-9	g__VAYN01	s__	72.74950697779668	83.88	3.05	71.43	3602936	7617	1
+Mx_All_3	d__Bacteria	p__Actinomycetota	c__Actinomycetia	o__Mycobacteriales	f__Mycobacteriaceae	g__Corynebacterium	s__Corynebacterium sputi	86.28963239362301	93.15	1.95	44.44	2834786	11120	1
+Mx_All_30	d__Bacteria	p__Actinomycetota	c__Thermoleophilia	o__Solirubrobacterales	f__70-9	g__VAYN01	s__	57.84930726171873	72.8	3.59	33.33	2780492	4032	1
+Mx_All_31	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Flavobacteriales	f__Flavobacteriaceae	g__Flavobacterium	s__	29.127298740455128	76.17	9.92	6.67	2950159	6184	1
+Mx_All_32	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Rhizobiales	f__Rhizobiaceae	g__Ochrobactrum	s__Ochrobactrum anthropi	76.09890346561846	97.77	6.09	100.0	4866001	238675	1
+Mx_All_33	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Burkholderiales	f__Burkholderiaceae_C	g__Bordetella_B	s__	69.5552654912264	79.35	2.61	50.0	3294389	7953	1
+Mx_All_34	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Sphingomonadales	f__Sphingomonadaceae	g__Novosphingobium	s__Novosphingobium sp004342985	71.16267888515303	87.6	4.49	76.0	4449789	158693	1
+Mx_All_35	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Chitinophagales	f__Chitinophagaceae	g__Edaphocola	s__	72.97100272251149	75.59	0.99	50.0	2705999	4699	1
+Mx_All_36	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Xanthomonadales	f__Xanthomonadaceae	g__Stenotrophomonas	s__Stenotrophomonas sp003086775	98.44595818743599	99.97	0.83	50.0	4625710	26419	1
+Mx_All_37	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Sphingomonadales	f__Sphingomonadaceae	g__Sphingobium	s__	85.7162877360252	90.94	1.56	28.57	2837568	18247	1
+Mx_All_38	d__Bacteria	p__Actinomycetota	c__Actinomycetia	o__Actinomycetales	f__Microbacteriaceae	g__Lacisediminihabitans	s__	82.05519383293755	84.41	1.05	80.0	2417711	12894	1
+Mx_All_39	d__Bacteria	p__Bacillota	c__Bacilli	o__Lactobacillales	f__Lactobacillaceae	g__Lactiplantibacillus	s__Lactiplantibacillus plantarum	53.19829753829009	89.36	7.77	9.52	2840750	7892	1
+Mx_All_4	d__Bacteria	p__Bacillota	c__Bacilli	o__Paenibacillales	f__NBRC-103111	g__Paenibacillus_E	s__	86.39050811736567	92.72	1.71	20.0	7202037	5715	1
+Mx_All_40	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Caulobacterales	f__Caulobacteraceae	g__Brevundimonas	s__Brevundimonas sp002479495	73.02143623853492	74.31	0.8	75.0	2555551	16706	1
+Mx_All_41	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Steroidobacterales	f__Steroidobacteraceae	g__PALSA-1196	s__	66.05071951490042	89.64	5.3	15.62	4645746	14646	1
+Mx_All_42	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Enterobacterales	f__Enterobacteriaceae	g__Pseudescherichia	s__Pseudescherichia vulneris	97.17138759541015	97.0	0.49	16.67	4178866	120063	1
+Mx_All_43	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Pseudomonadales	f__Moraxellaceae	g__Acinetobacter	s__	76.70941098880161	74.61	0.0	0.0	3362792	15806	1
+Mx_All_44	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Rhizobiales	f__Hyphomicrobiaceae	g__Hyphomicrobium_B	s__	73.95837085051295	80.89	1.95	42.86	3016508	9230	1
+Mx_All_45	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Rhizobiales	f__Rhizobiaceae	g__Rhizobium	s__Rhizobium sp017741935	89.20861098176411	99.02	2.8	54.17	5227590	220649	1
+Mx_All_46	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Sphingomonadales	f__Sphingomonadaceae	g__Sphingobium	s__	81.81293109492665	98.07	4.47	77.78	3834005	170738	1
+Mx_All_47	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Sphingomonadales	f__Sphingomonadaceae	g__Sphingobium	s__	86.6251666211296	92.88	1.82	28.57	3491313	44708	1
+Mx_All_48	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Sphingobacteriales	f__Sphingobacteriaceae	g__Sphingobacterium	s__Sphingobacterium puteale	73.76664066977264	80.33	1.9	40.0	5100687	22557	1
+Mx_All_49	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Rhizobiales	f__Rhizobiaceae	g__Agrobacterium	s__Agrobacterium rhizogenes_A	80.1363389552601	85.64	1.95	81.48	4304951	206518	1
+Mx_All_5	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Flavobacteriales	f__Weeksellaceae	g__Chryseobacterium	s__	85.99719661735632	87.48	0.74	0.0	4097446	27189	1
+Mx_All_50	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__REEB76	f__REEB76	g__	s__	70.35767092017679	89.53	4.49	27.78	2248792	11500	1
+Mx_All_51	d__Bacteria	p__Actinomycetota	c__Actinomycetia	o__Actinomycetales	f__Microbacteriaceae	g__Leifsonia	s__	92.470321574913	94.83	1.16	75.0	4065541	138243	1
+Mx_All_52	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Xanthomonadales	f__Xanthomonadaceae	g__Stenotrophomonas	s__	58.40642894498325	84.0	6.68	84.38	4319133	21862	1
+Mx_All_53	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Flavobacteriales	f__Flavobacteriaceae	g__Flavobacterium	s__	80.62143339783117	84.67	1.24	25.0	2432212	4818	1
+Mx_All_54	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Pseudomonadales	f__Pseudomonadaceae	g__Pseudomonas_E	s__Pseudomonas_E azotoformans	97.80049714112477	99.51	0.92	28.57	6748976	180014	1
+Mx_All_55	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Xanthomonadales	f__Xanthomonadaceae	g__Stenotrophomonas	s__Stenotrophomonas sp004348115	55.36060523470454	80.8	6.57	77.78	3987659	39895	1
+Mx_All_56	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Xanthomonadales	f__Rhodanobacteraceae	g__Dyella	s__	89.89689552614443	99.25	2.49	26.67	4556802	73388	1
+Mx_All_57	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Pseudomonadales	f__Pseudomonadaceae	g__Pseudomonas_E	s__Pseudomonas_E asiatica	70.55240160834826	95.81	6.44	75.81	6029499	13197	1
+Mx_All_58	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Caulobacterales	f__Caulobacteraceae	g__Asticcacaulis	s__	35.2079103610216	77.06	8.79	4.0	2789455	3109	1
+Mx_All_59	d__Bacteria	p__Actinomycetota	c__Actinomycetia	o__Actinomycetales	f__Microbacteriaceae	g__Lacisediminihabitans	s__	38.10045318952006	72.36	8.83	91.18	2333835	4770	1
+Mx_All_6	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Rhizobiales	f__Methyloligellaceae	g__	s__	53.625255918990824	73.86	4.75	36.84	2106665	3394	1
+Mx_All_60	d__Bacteria	p__Bacillota	c__Bacilli	o__Lactobacillales	f__Lactobacillaceae	g__Periweissella	s__Periweissella ghanensis	73.03961001863192	89.15	3.99	50.0	1639093	4889	1
+Mx_All_61	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Pseudomonadales	f__Moraxellaceae	g__Acinetobacter	s__Acinetobacter johnsonii	51.56777882254652	82.76	8.29	100.0	2112379	8621	1
+Mx_All_62	d__Bacteria	p__Actinomycetota	c__Actinomycetia	o__Mycobacteriales	f__Pseudonocardiaceae	g__Saccharomonospora	s__Saccharomonospora viridis	70.0321370862023	77.55	2.26	87.5	3213883	4067	1
+Mx_All_63	d__Bacteria	p__Pseudomonadota	c__Alphaproteobacteria	o__Caulobacterales	f__Caulobacteraceae	g__Brevundimonas	s__Brevundimonas sp022712235	72.17296925613302	79.7	2.37	93.75	2736342	15929	1
+Mx_All_64	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Enterobacterales	f__Enterobacteriaceae	g__Ewingella	s__Ewingella americana	44.549383510504704	70.53	7.02	100.0	5396449	15804	1
+Mx_All_65	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Xanthomonadales	f__Xanthomonadaceae	g__Pseudoxanthomonas_A	s__	77.50959648704983	75.34	0.0	0.0	3560984	21837	1
+Mx_All_66	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Sphingobacteriales	f__Sphingobacteriaceae	g__Sphingobacterium	s__	70.09902009179801	77.66	2.02	33.33	3470276	5389	1
+Mx_All_67	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Chitinophagales	f__Chitinophagaceae	g__Arachidicoccus	s__	80.95240600321306	93.03	3.4	76.47	5156338	44142	1
+Mx_All_68	d__Bacteria	p__Actinomycetota	c__Actinomycetia	o__Actinomycetales	f__Microbacteriaceae	g__Microbacterium	s__Microbacterium sp021341785	78.84293096832461	95.66	4.53	72.73	4092766	119268	1
+Mx_All_69	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Chitinophagales	f__Chitinophagaceae	g__Arachidicoccus	s__	71.39264606561973	98.52	7.42	100.0	4987085	127436	1
+Mx_All_7	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Xanthomonadales	f__Xanthomonadaceae	g__Stenotrophomonas	s__Stenotrophomonas daejeonensis	39.36304786621889	71.9	8.62	100.0	3373680	7693	1
+Mx_All_70	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Flavobacteriales	f__Flavobacteriaceae	g__Flavobacterium	s__Flavobacterium lindanitolerans	99.56234748262993	99.17	0.53	100.0	3686462	105851	1
+Mx_All_71	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Chitinophagales	f__Chitinophagaceae	g__Arachidicoccus	s__Arachidicoccus ginsenosidivorans	51.504353542949545	87.66	9.47	94.44	4942395	31752	1
+Mx_All_72	d__Bacteria	p__Actinomycetota	c__Actinomycetia	o__Acidothermales	f__Acidothermaceae	g__	s__	56.03193733866333	74.06	4.32	36.84	3093731	9139	1
+Mx_All_73	d__Bacteria	p__Actinomycetota	c__Actinomycetia	o__Actinomycetales	f__Microbacteriaceae	g__Pseudolysinimonas	s__	64.70929445538218	76.44	3.35	86.67	2407173	17049	1
+Mx_All_74	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Enterobacterales	f__Enterobacteriaceae	g__Kosakonia	s__Kosakonia cowanii	60.09006988887288	75.34	4.31	100.0	4868345	9553	1
+Mx_All_75	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Burkholderiales	f__Burkholderiaceae	g__Oxalicibacterium	s__	80.68342091862287	85.19	1.56	84.62	2436619	8845	1
+Mx_All_76	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Chitinophagales	f__Chitinophagaceae	g__Hanamia	s__	69.17512611656349	82.32	3.71	93.75	3559082	7145	1
+Mx_All_77	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Enterobacterales	f__Enterobacteriaceae	g__Citrobacter_A	s__Citrobacter_A farmeri	96.13538832417858	98.35	1.06	47.06	5115006	148972	1
+Mx_All_78	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Flavobacteriales	f__Flavobacteriaceae	g__Flavobacterium	s__	97.5392911747394	98.38	0.71	50.0	2550012	51119	1
+Mx_All_79	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Burkholderiales	f__Burkholderiaceae_C	g__Castellaniella	s__	83.97591947699776	89.39	1.74	71.43	2572725	12192	1
+Mx_All_8	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Xanthomonadales	f__Rhodanobacteraceae	g__Dyella	s__Dyella jiangningensis	59.41291496575602	77.71	4.33	30.43	4279988	11765	1
+Mx_All_80	d__Bacteria	p__Actinomycetota	c__Actinomycetia	o__Mycobacteriales	f__Mycobacteriaceae	g__Mycobacterium	s__Mycobacterium peregrinum_B	85.54829830506597	94.42	2.51	64.29	5877884	13466	1
+Mx_All_81	d__Bacteria	p__Patescibacteria	c__Saccharimonadia	o__Saccharimonadales	f__UBA4665	g__	s__	77.49173436199679	74.59	0.0	0.0	917624	636017	1
+Mx_All_82	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Flavobacteriales	f__Weeksellaceae	g__Elizabethkingia	s__Elizabethkingia miricola	88.83254664803081	93.6	1.73	100.0	3230540	20188	1
+Mx_All_83	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Xanthomonadales	f__Rhodanobacteraceae	g__Dyella	s__	70.54325774369923	76.9	1.72	0.0	4861648	30656	1
+Mx_All_84	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Sphingobacteriales	f__Sphingobacteriaceae	g__Pedobacter	s__	57.371550385558656	70.01	3.59	88.89	3440350	17410	1
+Mx_All_85	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Burkholderiales	f__Burkholderiaceae_B	g__Acidovorax	s__	75.9735788159737	79.62	1.25	57.14	3569632	6007	1
+Mx_All_87	d__Bacteria	p__Bacillota	c__Bacilli	o__Paenibacillales	f__Paenibacillaceae	g__Pristimantibacillus	s__Pristimantibacillus agaridevorans	42.70200679126216	74.83	7.89	71.43	6228242	2357	1
+Mx_All_88	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Pseudomonadales	f__Moraxellaceae	g__Acinetobacter	s__Acinetobacter soli	70.82266761225446	82.21	3.45	100.0	3000294	66886	1
+Mx_All_89	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Xanthomonadales	f__Rhodanobacteraceae	g__Rhodanobacter	s__Rhodanobacter glycinis	75.3044537181971	87.13	3.4	86.67	3580197	28533	1
+Mx_All_9	d__Bacteria	p__Bacteroidota	c__Bacteroidia	o__Cytophagales	f__Spirosomaceae	g__Dyadobacter	s__Dyadobacter fermentans_A	96.96146772472393	99.11	0.99	25.0	8338971	128214	1
+Mx_All_90	d__Bacteria	p__Actinomycetota	c__Actinomycetia	o__Actinomycetales	f__Microbacteriaceae	g__Microbacterium	s__Microbacterium sp002257455	88.72799670050337	92.45	1.25	0.0	4182791	113761	1
+Mx_All_91	d__Bacteria	p__Bacillota	c__Bacilli	o__Staphylococcales	f__Salinicoccaceae	g__Salinicoccus	s__	65.82681521746261	77.27	2.65	0.0	2044042	4108	1
+Mx_All_92	d__Bacteria	p__Pseudomonadota	c__Gammaproteobacteria	o__Pseudomonadales	f__Pseudomonadaceae	g__Pseudomonas_E	s__Pseudomonas_E mendocina	97.2739310843855	97.08	0.49	0.0	5331807	194027	1

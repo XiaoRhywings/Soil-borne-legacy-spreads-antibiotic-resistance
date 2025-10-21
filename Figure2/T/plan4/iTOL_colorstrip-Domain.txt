@@ -1,0 +1,103 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+BORDER_WIDTH	0
+COLOR	#bebada
+DATASET_LABEL	Domain
+LEGEND_COLORS	#1b9e77
+LEGEND_LABELS	d__Bacteria
+LEGEND_SHAPES	1
+LEGEND_TITLE	Domain
+MARGIN	5
+STRIP_WIDTH	25
+DATA
+Mx_All_1	#1b9e77	d__Bacteria
+Mx_All_10	#1b9e77	d__Bacteria
+Mx_All_11	#1b9e77	d__Bacteria
+Mx_All_12	#1b9e77	d__Bacteria
+Mx_All_13	#1b9e77	d__Bacteria
+Mx_All_14	#1b9e77	d__Bacteria
+Mx_All_15	#1b9e77	d__Bacteria
+Mx_All_16	#1b9e77	d__Bacteria
+Mx_All_17	#1b9e77	d__Bacteria
+Mx_All_18	#1b9e77	d__Bacteria
+Mx_All_19	#1b9e77	d__Bacteria
+Mx_All_2	#1b9e77	d__Bacteria
+Mx_All_20	#1b9e77	d__Bacteria
+Mx_All_21	#1b9e77	d__Bacteria
+Mx_All_22	#1b9e77	d__Bacteria
+Mx_All_23	#1b9e77	d__Bacteria
+Mx_All_24	#1b9e77	d__Bacteria
+Mx_All_25	#1b9e77	d__Bacteria
+Mx_All_26	#1b9e77	d__Bacteria
+Mx_All_27	#1b9e77	d__Bacteria
+Mx_All_28	#1b9e77	d__Bacteria
+Mx_All_29	#1b9e77	d__Bacteria
+Mx_All_3	#1b9e77	d__Bacteria
+Mx_All_30	#1b9e77	d__Bacteria
+Mx_All_31	#1b9e77	d__Bacteria
+Mx_All_32	#1b9e77	d__Bacteria
+Mx_All_33	#1b9e77	d__Bacteria
+Mx_All_34	#1b9e77	d__Bacteria
+Mx_All_35	#1b9e77	d__Bacteria
+Mx_All_36	#1b9e77	d__Bacteria
+Mx_All_37	#1b9e77	d__Bacteria
+Mx_All_38	#1b9e77	d__Bacteria
+Mx_All_39	#1b9e77	d__Bacteria
+Mx_All_4	#1b9e77	d__Bacteria
+Mx_All_40	#1b9e77	d__Bacteria
+Mx_All_41	#1b9e77	d__Bacteria
+Mx_All_42	#1b9e77	d__Bacteria
+Mx_All_43	#1b9e77	d__Bacteria
+Mx_All_44	#1b9e77	d__Bacteria
+Mx_All_45	#1b9e77	d__Bacteria
+Mx_All_46	#1b9e77	d__Bacteria
+Mx_All_47	#1b9e77	d__Bacteria
+Mx_All_48	#1b9e77	d__Bacteria
+Mx_All_49	#1b9e77	d__Bacteria
+Mx_All_5	#1b9e77	d__Bacteria
+Mx_All_50	#1b9e77	d__Bacteria
+Mx_All_51	#1b9e77	d__Bacteria
+Mx_All_52	#1b9e77	d__Bacteria
+Mx_All_53	#1b9e77	d__Bacteria
+Mx_All_54	#1b9e77	d__Bacteria
+Mx_All_55	#1b9e77	d__Bacteria
+Mx_All_56	#1b9e77	d__Bacteria
+Mx_All_57	#1b9e77	d__Bacteria
+Mx_All_58	#1b9e77	d__Bacteria
+Mx_All_59	#1b9e77	d__Bacteria
+Mx_All_6	#1b9e77	d__Bacteria
+Mx_All_60	#1b9e77	d__Bacteria
+Mx_All_61	#1b9e77	d__Bacteria
+Mx_All_62	#1b9e77	d__Bacteria
+Mx_All_63	#1b9e77	d__Bacteria
+Mx_All_64	#1b9e77	d__Bacteria
+Mx_All_65	#1b9e77	d__Bacteria
+Mx_All_66	#1b9e77	d__Bacteria
+Mx_All_67	#1b9e77	d__Bacteria
+Mx_All_68	#1b9e77	d__Bacteria
+Mx_All_69	#1b9e77	d__Bacteria
+Mx_All_7	#1b9e77	d__Bacteria
+Mx_All_70	#1b9e77	d__Bacteria
+Mx_All_71	#1b9e77	d__Bacteria
+Mx_All_72	#1b9e77	d__Bacteria
+Mx_All_73	#1b9e77	d__Bacteria
+Mx_All_74	#1b9e77	d__Bacteria
+Mx_All_75	#1b9e77	d__Bacteria
+Mx_All_76	#1b9e77	d__Bacteria
+Mx_All_77	#1b9e77	d__Bacteria
+Mx_All_78	#1b9e77	d__Bacteria
+Mx_All_79	#1b9e77	d__Bacteria
+Mx_All_8	#1b9e77	d__Bacteria
+Mx_All_80	#1b9e77	d__Bacteria
+Mx_All_81	#1b9e77	d__Bacteria
+Mx_All_82	#1b9e77	d__Bacteria
+Mx_All_83	#1b9e77	d__Bacteria
+Mx_All_84	#1b9e77	d__Bacteria
+Mx_All_85	#1b9e77	d__Bacteria
+Mx_All_87	#1b9e77	d__Bacteria
+Mx_All_88	#1b9e77	d__Bacteria
+Mx_All_89	#1b9e77	d__Bacteria
+Mx_All_9	#1b9e77	d__Bacteria
+Mx_All_90	#1b9e77	d__Bacteria
+Mx_All_91	#1b9e77	d__Bacteria
+Mx_All_92	#1b9e77	d__Bacteria
